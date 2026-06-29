@@ -1,0 +1,1458 @@
+2026-06-25 09:52:29,983  INFO      Loaded 154 rows from meta_data.xlsx
+2026-06-25 09:52:29,998  INFO      Resumed progress — 7 rows already done
+2026-06-25 09:52:31,431  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 09:53:59,265  INFO      Login confirmed — starting automation
+2026-06-25 09:53:59,268  INFO      Row 1/154  |  search: 'affiliate'
+2026-06-25 09:53:59,268  INFO        Already done — skipping
+2026-06-25 09:53:59,270  INFO      Row 2/154  |  search: 'canadian north'
+2026-06-25 09:53:59,270  INFO        Already done — skipping
+2026-06-25 09:53:59,271  INFO      Row 3/154  |  search: 'caribbean airlines'
+2026-06-25 09:53:59,272  INFO        Already done — skipping
+2026-06-25 09:53:59,273  INFO      Row 4/154  |  search: 'continental airlines'
+2026-06-25 09:53:59,273  INFO        Already done — skipping
+2026-06-25 09:53:59,274  INFO      Row 5/154  |  search: 'gol'
+2026-06-25 09:53:59,274  INFO        Already done — skipping
+2026-06-25 09:53:59,276  INFO      Row 6/154  |  search: 'intercaribbean airways'
+2026-06-25 09:53:59,276  INFO        Already done — skipping
+2026-06-25 09:53:59,277  INFO      Row 7/154  |  search: 'lift'
+2026-06-25 09:54:05,379  INFO        Nav item clicked
+2026-06-25 09:54:10,104  INFO        Search field cleared
+2026-06-25 09:54:10,654  INFO        Typed search term: 'lift'
+2026-06-25 09:54:12,716  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:54:14,281  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:54:29,290  INFO        Meta description filled (151 chars)
+2026-06-25 09:54:30,937  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:54:35,152  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:54:36,169  INFO        Row 7 DONE
+2026-06-25 09:54:36,178  INFO      Row 8/154  |  search: 'mexicana'
+2026-06-25 09:54:45,221  INFO        Nav item clicked
+2026-06-25 09:54:49,908  INFO        Search field cleared
+2026-06-25 09:54:50,673  INFO        Typed search term: 'mexicana'
+2026-06-25 09:54:52,698  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:54:54,201  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:55:04,437  INFO        Meta description filled (159 chars)
+2026-06-25 09:55:05,802  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:55:08,850  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:55:09,862  INFO        Row 8 DONE
+2026-06-25 09:55:09,863  INFO      Row 9/154  |  search: 'norse atlantic airways'
+2026-06-25 09:55:16,401  INFO        Nav item clicked
+2026-06-25 09:55:21,035  INFO        Search field cleared
+2026-06-25 09:55:22,882  INFO        Typed search term: 'norse atlantic airways'
+2026-06-25 09:55:24,899  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:55:26,333  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:55:36,263  INFO        Meta description filled (156 chars)
+2026-06-25 09:55:37,598  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:55:41,481  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:55:42,489  INFO        Row 9 DONE
+2026-06-25 09:55:42,490  INFO      Row 10/154  |  search: 'royal jordanian airlines'
+2026-06-25 09:55:49,172  INFO        Nav item clicked
+2026-06-25 09:55:53,801  INFO        Search field cleared
+2026-06-25 09:55:55,774  INFO        Typed search term: 'royal jordanian airlines'
+2026-06-25 09:55:57,791  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:55:59,230  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:56:09,789  INFO        Meta description filled (158 chars)
+2026-06-25 09:56:11,193  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:56:14,400  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:56:15,416  INFO        Row 10 DONE
+2026-06-25 09:56:15,418  INFO      Row 11/154  |  search: 'shanghai airlines'
+2026-06-25 09:56:21,774  INFO        Nav item clicked
+2026-06-25 09:56:26,394  INFO        Search field cleared
+2026-06-25 09:56:27,873  INFO        Typed search term: 'shanghai airlines'
+2026-06-25 09:56:29,894  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:56:31,373  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:56:41,491  INFO        Meta description filled (156 chars)
+2026-06-25 09:56:42,818  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:56:46,184  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:56:47,189  INFO        Row 11 DONE
+2026-06-25 09:56:47,191  INFO      Row 12/154  |  search: 'sunrise airways'
+2026-06-25 09:56:53,423  INFO        Nav item clicked
+2026-06-25 09:56:58,063  INFO        Search field cleared
+2026-06-25 09:56:59,395  INFO        Typed search term: 'sunrise airways'
+2026-06-25 09:57:01,414  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:57:02,864  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:57:12,263  INFO        Meta description filled (154 chars)
+2026-06-25 09:57:13,636  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:57:17,369  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:57:18,385  INFO        Row 12 DONE
+2026-06-25 09:57:18,387  INFO      Row 13/154  |  search: 'swiss'
+2026-06-25 09:57:24,511  INFO        Nav item clicked
+2026-06-25 09:57:29,141  INFO        Search field cleared
+2026-06-25 09:57:29,681  INFO        Typed search term: 'swiss'
+2026-06-25 09:57:31,702  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:57:33,130  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:57:41,914  INFO        Meta description filled (152 chars)
+2026-06-25 09:57:43,280  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:57:47,045  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:57:48,054  INFO        Row 13 DONE
+2026-06-25 09:57:48,055  INFO      Row 14/154  |  search: 'united nigeria airlines'
+2026-06-25 09:57:53,716  INFO        Nav item clicked
+2026-06-25 09:57:58,336  INFO        Search field cleared
+2026-06-25 09:58:00,241  INFO        Typed search term: 'united nigeria airlines'
+2026-06-25 09:58:02,263  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:58:03,687  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:58:12,764  INFO        Meta description filled (157 chars)
+2026-06-25 09:58:14,124  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:58:17,848  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:58:18,855  INFO        Row 14 DONE
+2026-06-25 09:58:18,856  INFO      Row 15/154  |  search: 'vietnam airlines'
+2026-06-25 09:58:24,789  INFO        Nav item clicked
+2026-06-25 09:58:29,393  INFO        Search field cleared
+2026-06-25 09:58:30,784  INFO        Typed search term: 'vietnam airlines'
+2026-06-25 09:58:32,797  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:58:34,263  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:58:44,247  INFO        Meta description filled (155 chars)
+2026-06-25 09:58:45,581  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 09:58:48,881  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 09:58:49,891  INFO        Row 15 DONE
+2026-06-25 09:58:49,892  INFO      Row 16/154  |  search: 'airlines'
+2026-06-25 09:58:56,162  INFO        Nav item clicked
+2026-06-25 09:59:00,802  INFO        Search field cleared
+2026-06-25 09:59:01,568  INFO        Typed search term: 'airlines'
+2026-06-25 09:59:03,584  INFO        Results loaded (matched: [role="option"])
+2026-06-25 09:59:04,878  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 09:59:35,900  ERROR       Row 16 FAILED: seo.metaDescription field not found
+2026-06-25 10:00:39,815  INFO      Row 17/154  |  search: 'airlines that fly airbus planes'
+2026-06-25 10:00:47,136  INFO        Nav item clicked
+2026-06-25 10:00:51,808  INFO        Search field cleared
+2026-06-25 10:00:54,464  INFO        Typed search term: 'airlines that fly airbus planes'
+2026-06-25 10:00:56,488  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:00:57,972  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:01:08,149  INFO        Meta description filled (157 chars)
+2026-06-25 10:01:09,530  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:01:12,853  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:01:13,861  INFO        Row 17 DONE
+2026-06-25 10:01:13,862  INFO      Row 18/154  |  search: 'airlines that offer free baggage'
+2026-06-25 10:01:20,016  INFO        Nav item clicked
+2026-06-25 10:01:24,693  INFO        Search field cleared
+2026-06-25 10:01:27,362  INFO        Typed search term: 'airlines that offer free baggage'
+2026-06-25 10:01:29,396  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:01:30,939  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:01:40,598  INFO        Meta description filled (149 chars)
+2026-06-25 10:01:42,025  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:01:45,301  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:01:46,312  INFO        Row 18 DONE
+2026-06-25 10:01:46,313  INFO      Row 19/154  |  search: 'airlines that speak german'
+2026-06-25 10:01:52,474  INFO        Nav item clicked
+2026-06-25 10:01:57,141  INFO        Search field cleared
+2026-06-25 10:01:59,340  INFO        Typed search term: 'airlines that speak german'
+2026-06-25 10:02:01,365  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:02:02,861  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:02:12,175  INFO        Meta description filled (156 chars)
+2026-06-25 10:02:13,544  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:02:16,649  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:02:17,658  INFO        Row 19 DONE
+2026-06-25 10:02:17,660  INFO      Row 20/154  |  search: 'airlines with beds'
+2026-06-25 10:02:24,141  INFO        Nav item clicked
+2026-06-25 10:02:28,790  INFO        Search field cleared
+2026-06-25 10:02:30,365  INFO        Typed search term: 'airlines with beds'
+2026-06-25 10:02:32,394  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:02:33,857  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:02:43,231  INFO        Meta description filled (157 chars)
+2026-06-25 10:02:44,611  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:02:47,779  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:02:48,783  INFO        Row 20 DONE
+2026-06-25 10:02:48,784  INFO      Row 21/154  |  search: 'airport lounge'
+2026-06-25 10:02:54,955  INFO        Nav item clicked
+2026-06-25 10:02:59,625  INFO        Search field cleared
+2026-06-25 10:03:00,894  INFO        Typed search term: 'airport lounge'
+2026-06-25 10:03:02,911  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:03:04,430  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:03:13,175  INFO        Meta description filled (140 chars)
+2026-06-25 10:03:14,540  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:03:17,600  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:03:18,617  INFO        Row 21 DONE
+2026-06-25 10:03:18,619  INFO      Row 22/154  |  search: 'blackpink deadline world tour 2025'
+2026-06-25 10:03:24,424  INFO        Nav item clicked
+2026-06-25 10:03:29,049  INFO        Search field cleared
+2026-06-25 10:03:31,885  INFO        Typed search term: 'blackpink deadline world tour 2025'
+2026-06-25 10:03:33,901  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:03:35,377  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:03:44,532  INFO        Meta description filled (152 chars)
+2026-06-25 10:03:45,922  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:03:49,331  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:03:50,343  INFO        Row 22 DONE
+2026-06-25 10:03:50,344  INFO      Row 23/154  |  search: 'air passenger rights introduction compensation and beyond'
+2026-06-25 10:03:57,001  INFO        Nav item clicked
+2026-06-25 10:04:01,651  INFO        Search field cleared
+2026-06-25 10:04:06,265  INFO        Typed search term: 'air passenger rights introduction compensation and beyond'
+2026-06-25 10:04:08,286  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:04:09,709  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:04:17,994  INFO        Meta description filled (141 chars)
+2026-06-25 10:04:19,447  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:04:22,169  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:04:23,179  INFO        Row 23 DONE
+2026-06-25 10:04:23,180  INFO      Row 24/154  |  search: 'fly fairly pagaleve the future of flight payments in brazil'
+2026-06-25 10:04:29,016  INFO        Nav item clicked
+2026-06-25 10:04:33,688  INFO        Search field cleared
+2026-06-25 10:04:38,415  INFO        Typed search term: 'fly fairly pagaleve the future of flight payments in brazil'
+2026-06-25 10:04:40,436  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:04:41,874  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:04:50,767  INFO        Meta description filled (158 chars)
+2026-06-25 10:04:52,123  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:04:55,148  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:04:56,161  INFO        Row 24 DONE
+2026-06-25 10:04:56,163  INFO      Row 25/154  |  search: 'is fly fairly legit'
+2026-06-25 10:05:02,394  INFO        Nav item clicked
+2026-06-25 10:05:07,041  INFO        Search field cleared
+2026-06-25 10:05:08,719  INFO        Typed search term: 'is fly fairly legit'
+2026-06-25 10:05:10,735  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:05:12,313  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:05:22,154  INFO        Meta description filled (142 chars)
+2026-06-25 10:05:23,549  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:05:26,734  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:05:27,740  INFO        Row 25 DONE
+2026-06-25 10:05:27,742  INFO      Row 26/154  |  search: 'why are flights so expensive right now'
+2026-06-25 10:05:34,255  INFO        Nav item clicked
+2026-06-25 10:05:38,947  INFO        Search field cleared
+2026-06-25 10:05:42,164  INFO        Typed search term: 'why are flights so expensive right now'
+2026-06-25 10:05:44,188  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:05:45,625  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:05:55,098  INFO        Meta description filled (156 chars)
+2026-06-25 10:05:56,636  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:05:59,900  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:06:00,922  INFO        Row 26 DONE
+2026-06-25 10:06:00,924  INFO      Row 27/154  |  search: 'boeing 777 flights airlines routes and travel info'
+2026-06-25 10:06:07,592  INFO        Nav item clicked
+2026-06-25 10:06:12,254  INFO        Search field cleared
+2026-06-25 10:06:16,269  INFO        Typed search term: 'boeing 777 flights airlines routes and travel info'
+2026-06-25 10:06:18,289  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:06:19,804  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:06:29,664  INFO        Meta description filled (154 chars)
+2026-06-25 10:06:31,070  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:06:34,286  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:06:35,307  INFO        Row 27 DONE
+2026-06-25 10:06:35,311  INFO      Row 28/154  |  search: 'book now pay later'
+2026-06-25 10:06:42,263  INFO        Nav item clicked
+2026-06-25 10:06:46,951  INFO        Search field cleared
+2026-06-25 10:06:48,564  INFO        Typed search term: 'book now pay later'
+2026-06-25 10:06:50,593  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:06:51,903  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:07:22,924  ERROR       Row 28 FAILED: seo.metaDescription field not found
+2026-06-25 10:08:03,422  INFO      Row 29/154  |  search: 'book refundable flights with ease'
+2026-06-25 10:08:10,400  INFO        Nav item clicked
+2026-06-25 10:08:15,073  INFO        Search field cleared
+2026-06-25 10:08:17,815  INFO        Typed search term: 'book refundable flights with ease'
+2026-06-25 10:08:19,835  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:08:21,321  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:08:30,861  INFO        Meta description filled (156 chars)
+2026-06-25 10:08:32,444  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:08:35,728  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:08:36,739  INFO        Row 29 DONE
+2026-06-25 10:08:36,740  INFO      Row 30/154  |  search: 'bts world tour 2026 bnpl flights'
+2026-06-25 10:08:42,868  INFO        Nav item clicked
+2026-06-25 10:08:47,509  INFO        Search field cleared
+2026-06-25 10:08:50,198  INFO        Typed search term: 'bts world tour 2026 bnpl flights'
+2026-06-25 10:08:52,220  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:08:53,800  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:09:03,182  INFO        Meta description filled (149 chars)
+2026-06-25 10:09:04,565  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:09:07,930  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:09:08,941  INFO        Row 30 DONE
+2026-06-25 10:09:08,942  INFO      Row 31/154  |  search: 'business class'
+2026-06-25 10:09:15,205  INFO        Nav item clicked
+2026-06-25 10:09:19,863  INFO        Search field cleared
+2026-06-25 10:09:21,128  INFO        Typed search term: 'business class'
+2026-06-25 10:09:23,159  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:09:24,646  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:09:34,501  INFO        Meta description filled (159 chars)
+2026-06-25 10:09:35,875  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:09:39,259  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:09:40,270  INFO        Row 31 DONE
+2026-06-25 10:09:40,271  INFO      Row 32/154  |  search: 'buy flights on finance'
+2026-06-25 10:09:46,449  INFO        Nav item clicked
+2026-06-25 10:09:51,107  INFO        Search field cleared
+2026-06-25 10:09:52,975  INFO        Typed search term: 'buy flights on finance'
+2026-06-25 10:09:55,002  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:09:56,513  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:10:06,594  INFO        Meta description filled (155 chars)
+2026-06-25 10:10:07,958  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:10:11,080  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:10:12,096  INFO        Row 32 DONE
+2026-06-25 10:10:12,097  INFO      Row 33/154  |  search: 'buy now pay later flights myths vs facts'
+2026-06-25 10:10:18,740  INFO        Nav item clicked
+2026-06-25 10:10:23,382  INFO        Search field cleared
+2026-06-25 10:10:26,683  INFO        Typed search term: 'buy now pay later flights myths vs facts'
+2026-06-25 10:10:28,706  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:10:30,184  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:10:40,224  INFO        Meta description filled (150 chars)
+2026-06-25 10:10:41,614  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:10:45,026  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:10:46,034  INFO        Row 33 DONE
+2026-06-25 10:10:46,036  INFO      Row 34/154  |  search: 'cabin baggage and personal items know what to pack'
+2026-06-25 10:10:52,355  INFO        Nav item clicked
+2026-06-25 10:10:56,997  INFO        Search field cleared
+2026-06-25 10:11:01,047  INFO        Typed search term: 'cabin baggage and personal items know what to pack'
+2026-06-25 10:11:03,067  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:11:04,532  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:11:13,533  INFO        Meta description filled (154 chars)
+2026-06-25 10:11:15,039  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:11:18,369  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:11:19,378  INFO        Row 34 DONE
+2026-06-25 10:11:19,380  INFO      Row 35/154  |  search: 'cancellation protection'
+2026-06-25 10:11:25,112  INFO        Nav item clicked
+2026-06-25 10:11:29,785  INFO        Search field cleared
+2026-06-25 10:11:31,743  INFO        Typed search term: 'cancellation protection'
+2026-06-25 10:11:33,769  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:11:35,278  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:11:44,250  INFO        Meta description filled (131 chars)
+2026-06-25 10:11:45,629  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:11:48,771  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:11:49,780  INFO        Row 35 DONE
+2026-06-25 10:11:49,781  INFO      Row 36/154  |  search: 'carbon offsetting'
+2026-06-25 10:11:55,913  INFO        Nav item clicked
+2026-06-25 10:12:00,562  INFO        Search field cleared
+2026-06-25 10:12:02,063  INFO        Typed search term: 'carbon offsetting'
+2026-06-25 10:12:04,090  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:12:05,621  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:12:15,332  INFO        Meta description filled (152 chars)
+2026-06-25 10:12:16,680  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:12:19,770  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:12:20,786  INFO        Row 36 DONE
+2026-06-25 10:12:20,787  INFO      Row 37/154  |  search: 'cheap flights uk'
+2026-06-25 10:12:27,098  INFO        Nav item clicked
+2026-06-25 10:12:31,822  INFO        Search field cleared
+2026-06-25 10:12:33,248  INFO        Typed search term: 'cheap flights uk'
+2026-06-25 10:12:35,280  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:12:36,764  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:12:46,295  INFO        Meta description filled (159 chars)
+2026-06-25 10:12:47,783  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:12:51,270  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:12:52,280  INFO        Row 37 DONE
+2026-06-25 10:12:52,282  INFO      Row 38/154  |  search: 'cheap last minute flights'
+2026-06-25 10:12:59,208  INFO        Nav item clicked
+2026-06-25 10:13:03,851  INFO        Search field cleared
+2026-06-25 10:13:05,994  INFO        Typed search term: 'cheap last minute flights'
+2026-06-25 10:13:08,021  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:13:09,518  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:13:18,714  INFO        Meta description filled (157 chars)
+2026-06-25 10:13:20,093  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:13:23,331  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:13:24,343  INFO        Row 38 DONE
+2026-06-25 10:13:24,345  INFO      Row 39/154  |  search: 'delayed baggage compensation'
+2026-06-25 10:13:30,632  INFO        Nav item clicked
+2026-06-25 10:13:35,322  INFO        Search field cleared
+2026-06-25 10:13:37,747  INFO        Typed search term: 'delayed baggage compensation'
+2026-06-25 10:13:39,776  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:13:41,284  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:13:50,975  INFO        Meta description filled (146 chars)
+2026-06-25 10:13:52,342  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:13:55,457  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:13:56,476  INFO        Row 39 DONE
+2026-06-25 10:13:56,477  INFO      Row 40/154  |  search: 'departure taxes'
+2026-06-25 10:14:02,617  INFO        Nav item clicked
+2026-06-25 10:14:07,271  INFO        Search field cleared
+2026-06-25 10:14:08,633  INFO        Typed search term: 'departure taxes'
+2026-06-25 10:14:10,652  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:14:12,144  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:14:21,770  INFO        Meta description filled (149 chars)
+2026-06-25 10:14:23,148  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:14:26,355  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:14:27,365  INFO        Row 40 DONE
+2026-06-25 10:14:27,367  INFO      Row 41/154  |  search: 'australia adventure culture and natural beauty in one'
+2026-06-25 10:14:33,570  INFO        Nav item clicked
+2026-06-25 10:14:38,245  INFO        Search field cleared
+2026-06-25 10:14:42,536  INFO        Typed search term: 'australia adventure culture and natural beauty in one'
+2026-06-25 10:14:44,564  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:14:46,043  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:14:55,305  INFO        Meta description filled (153 chars)
+2026-06-25 10:14:56,675  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:15:00,046  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:15:01,064  INFO        Row 41 DONE
+2026-06-25 10:15:01,066  INFO      Row 42/154  |  search: 'explore the smallest countries in europe'
+2026-06-25 10:15:07,439  INFO        Nav item clicked
+2026-06-25 10:15:12,115  INFO        Search field cleared
+2026-06-25 10:15:15,428  INFO        Typed search term: 'explore the smallest countries in europe'
+2026-06-25 10:15:17,456  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:15:18,961  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:15:30,402  INFO        Meta description filled (153 chars)
+2026-06-25 10:15:31,780  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:15:35,463  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:15:36,470  INFO        Row 42 DONE
+2026-06-25 10:15:36,472  INFO      Row 43/154  |  search: 'fly to las vegas the city that never sleeps'
+2026-06-25 10:15:42,951  INFO        Nav item clicked
+2026-06-25 10:15:47,633  INFO        Search field cleared
+2026-06-25 10:15:51,155  INFO        Typed search term: 'fly to las vegas the city that never sleeps'
+2026-06-25 10:15:53,180  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:15:54,676  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:16:03,726  INFO        Meta description filled (158 chars)
+2026-06-25 10:16:05,085  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:16:08,296  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:16:09,307  INFO        Row 43 DONE
+2026-06-25 10:16:09,308  INFO      Row 44/154  |  search: 'fly to mexico city where history meets adventure'
+2026-06-25 10:16:15,728  INFO        Nav item clicked
+2026-06-25 10:16:20,388  INFO        Search field cleared
+2026-06-25 10:16:24,301  INFO        Typed search term: 'fly to mexico city where history meets adventure'
+2026-06-25 10:16:26,324  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:16:27,792  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:16:36,821  INFO        Meta description filled (150 chars)
+2026-06-25 10:16:38,189  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:16:41,329  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:16:42,342  INFO        Row 44 DONE
+2026-06-25 10:16:42,344  INFO      Row 45/154  |  search: 'fly to thailand your next dream destination'
+2026-06-25 10:16:48,656  INFO        Nav item clicked
+2026-06-25 10:16:53,296  INFO        Search field cleared
+2026-06-25 10:16:56,805  INFO        Typed search term: 'fly to thailand your next dream destination'
+2026-06-25 10:16:58,824  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:17:00,213  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:17:09,965  INFO        Meta description filled (158 chars)
+2026-06-25 10:17:11,388  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:17:14,612  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:17:15,626  INFO        Row 45 DONE
+2026-06-25 10:17:15,628  INFO      Row 46/154  |  search: 'hawaii your gateway to paradise'
+2026-06-25 10:17:21,457  INFO        Nav item clicked
+2026-06-25 10:17:26,143  INFO        Search field cleared
+2026-06-25 10:17:28,683  INFO        Typed search term: 'hawaii your gateway to paradise'
+2026-06-25 10:17:30,704  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:17:32,179  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:17:41,620  INFO        Meta description filled (158 chars)
+2026-06-25 10:17:42,988  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:17:47,168  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:17:48,183  INFO        Row 46 DONE
+2026-06-25 10:17:48,184  INFO      Row 47/154  |  search: 'saudi arabia travel essentials things to know before you visit'
+2026-06-25 10:17:54,435  INFO        Nav item clicked
+2026-06-25 10:17:59,117  INFO        Search field cleared
+2026-06-25 10:18:04,144  INFO        Typed search term: 'saudi arabia travel essentials things to know before you visit'
+2026-06-25 10:18:06,174  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:18:07,655  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:18:16,683  INFO        Meta description filled (147 chars)
+2026-06-25 10:18:18,063  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:18:21,234  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:18:22,243  INFO        Row 47 DONE
+2026-06-25 10:18:22,245  INFO      Row 48/154  |  search: 'disney abu dhabi'
+2026-06-25 10:18:28,529  INFO        Nav item clicked
+2026-06-25 10:18:33,204  INFO        Search field cleared
+2026-06-25 10:18:34,622  INFO        Typed search term: 'disney abu dhabi'
+2026-06-25 10:18:36,642  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:18:38,102  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:18:47,817  INFO        Meta description filled (132 chars)
+2026-06-25 10:18:49,199  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:18:52,393  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:18:53,409  INFO        Row 48 DONE
+2026-06-25 10:18:53,410  INFO      Row 49/154  |  search: 'emailsig'
+2026-06-25 10:18:59,666  INFO        Nav item clicked
+2026-06-25 10:19:04,334  INFO        Search field cleared
+2026-06-25 10:19:05,149  INFO        Typed search term: 'emailsig'
+2026-06-25 10:19:07,180  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:19:08,681  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:19:17,212  INFO        Meta description filled (150 chars)
+2026-06-25 10:19:18,548  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:19:21,113  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:19:22,123  INFO        Row 49 DONE
+2026-06-25 10:19:22,124  INFO      Row 50/154  |  search: 'emi flights'
+2026-06-25 10:19:28,245  INFO        Nav item clicked
+2026-06-25 10:19:32,887  INFO        Search field cleared
+2026-06-25 10:19:33,896  INFO        Typed search term: 'emi flights'
+2026-06-25 10:19:35,979  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:19:37,478  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:19:47,489  INFO        Meta description filled (159 chars)
+2026-06-25 10:19:48,906  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:19:51,865  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:19:52,878  INFO        Row 50 DONE
+2026-06-25 10:19:52,880  INFO      Row 51/154  |  search: 'esim'
+2026-06-25 10:19:58,692  INFO        Nav item clicked
+2026-06-25 10:20:03,337  INFO        Search field cleared
+2026-06-25 10:20:03,815  INFO        Typed search term: 'esim'
+2026-06-25 10:20:05,866  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:20:07,385  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:20:16,437  INFO        Meta description filled (153 chars)
+2026-06-25 10:20:17,808  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:20:20,975  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:20:21,991  INFO        Row 51 DONE
+2026-06-25 10:20:21,995  INFO      Row 52/154  |  search: "exploring the world's dry airlines and airports a guide to alcohol free travel"
+2026-06-25 10:20:28,201  INFO        Nav item clicked
+2026-06-25 10:20:32,877  INFO        Search field cleared
+2026-06-25 10:20:39,185  INFO        Typed search term: "exploring the world's dry airlines and airports a guide to alcohol free travel"
+2026-06-25 10:20:41,209  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:20:42,683  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:20:51,507  INFO        Meta description filled (144 chars)
+2026-06-25 10:20:52,878  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:20:56,090  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:20:57,107  INFO        Row 52 DONE
+2026-06-25 10:20:57,109  INFO      Row 53/154  |  search: 'fly now pay later'
+2026-06-25 10:21:02,926  INFO        Nav item clicked
+2026-06-25 10:21:07,570  INFO        Search field cleared
+2026-06-25 10:21:09,081  INFO        Typed search term: 'fly now pay later'
+2026-06-25 10:21:11,111  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:21:13,609  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:21:44,644  ERROR       Row 53 FAILED: seo.metaDescription field not found
+2026-06-25 10:22:43,492  INFO      Row 54/154  |  search: 'fly now pay laterblackpink deadline world tour 2025'
+2026-06-25 10:22:50,123  INFO        Nav item clicked
+2026-06-25 10:22:54,789  INFO        Search field cleared
+2026-06-25 10:22:58,912  INFO        Typed search term: 'fly now pay laterblackpink deadline world tour 2025'
+2026-06-25 10:23:00,938  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:23:02,423  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:23:11,666  INFO        Meta description filled (143 chars)
+2026-06-25 10:23:13,033  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:23:17,563  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:23:18,577  INFO        Row 54 DONE
+2026-06-25 10:23:18,578  INFO      Row 55/154  |  search: 'fly smarter with premium economy deals'
+2026-06-25 10:23:25,050  INFO        Nav item clicked
+2026-06-25 10:23:29,727  INFO        Search field cleared
+2026-06-25 10:23:32,871  INFO        Typed search term: 'fly smarter with premium economy deals'
+2026-06-25 10:23:34,893  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:23:36,375  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:23:45,120  INFO        Meta description filled (148 chars)
+2026-06-25 10:23:46,487  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:23:49,459  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:23:50,473  INFO        Row 55 DONE
+2026-06-25 10:23:50,474  INFO      Row 56/154  |  search: 'flying through turbulence'
+2026-06-25 10:23:56,661  INFO        Nav item clicked
+2026-06-25 10:24:01,327  INFO        Search field cleared
+2026-06-25 10:24:03,466  INFO        Typed search term: 'flying through turbulence'
+2026-06-25 10:24:05,489  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:24:06,986  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:24:16,330  INFO        Meta description filled (145 chars)
+2026-06-25 10:24:17,711  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:24:20,938  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:24:21,958  INFO        Row 56 DONE
+2026-06-25 10:24:21,959  INFO      Row 57/154  |  search: 'g dragon ubermensch 2025'
+2026-06-25 10:24:28,213  INFO        Nav item clicked
+2026-06-25 10:24:32,866  INFO        Search field cleared
+2026-06-25 10:24:34,911  INFO        Typed search term: 'g dragon ubermensch 2025'
+2026-06-25 10:24:36,934  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:24:38,420  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:24:47,839  INFO        Meta description filled (143 chars)
+2026-06-25 10:24:49,234  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:24:52,466  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:24:53,477  INFO        Row 57 DONE
+2026-06-25 10:24:53,478  INFO      Row 58/154  |  search: 'get through airport security fast'
+2026-06-25 10:24:59,682  INFO        Nav item clicked
+2026-06-25 10:25:04,363  INFO        Search field cleared
+2026-06-25 10:25:07,239  INFO        Typed search term: 'get through airport security fast'
+2026-06-25 10:25:09,286  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:25:10,858  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:25:20,104  INFO        Meta description filled (140 chars)
+2026-06-25 10:25:21,464  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:25:24,909  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:25:25,925  INFO        Row 58 DONE
+2026-06-25 10:25:25,926  INFO      Row 59/154  |  search: 'guide to financial flexibility in travel'
+2026-06-25 10:25:32,049  INFO        Nav item clicked
+2026-06-25 10:25:36,738  INFO        Search field cleared
+2026-06-25 10:25:40,003  INFO        Typed search term: 'guide to financial flexibility in travel'
+2026-06-25 10:25:42,058  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:25:43,557  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:25:53,058  INFO        Meta description filled (158 chars)
+2026-06-25 10:25:54,423  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:25:57,600  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:25:58,612  INFO        Row 59 DONE
+2026-06-25 10:25:58,613  INFO      Row 60/154  |  search: 'how crypto payments are revolutionizing travel bookings'
+2026-06-25 10:26:05,208  INFO        Nav item clicked
+2026-06-25 10:26:09,861  INFO        Search field cleared
+2026-06-25 10:26:14,349  INFO        Typed search term: 'how crypto payments are revolutionizing travel bookings'
+2026-06-25 10:26:16,372  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:26:17,857  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:26:28,097  INFO        Meta description filled (151 chars)
+2026-06-25 10:26:29,484  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:26:32,920  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:26:33,939  INFO        Row 60 DONE
+2026-06-25 10:26:33,941  INFO      Row 61/154  |  search: 'installments flights'
+2026-06-25 10:26:40,188  INFO        Nav item clicked
+2026-06-25 10:26:44,864  INFO        Search field cleared
+2026-06-25 10:26:46,586  INFO        Typed search term: 'installments flights'
+2026-06-25 10:26:48,610  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:26:49,919  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:27:20,942  ERROR       Row 61 FAILED: seo.metaDescription field not found
+2026-06-25 10:30:27,692  INFO      Row 62/154  |  search: 'is fly fairly legit'
+2026-06-25 10:30:34,467  INFO        Nav item clicked
+2026-06-25 10:30:39,160  INFO        Search field cleared
+2026-06-25 10:30:40,844  INFO        Typed search term: 'is fly fairly legit'
+2026-06-25 10:30:42,936  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:30:44,458  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:30:54,066  INFO        Meta description filled (157 chars)
+2026-06-25 10:30:55,738  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:30:58,992  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:31:00,002  INFO        Row 62 DONE
+2026-06-25 10:31:00,004  INFO      Row 63/154  |  search: 'klarna x latitude festival 2025'
+2026-06-25 10:31:06,481  INFO        Nav item clicked
+2026-06-25 10:31:11,125  INFO        Search field cleared
+2026-06-25 10:31:13,764  INFO        Typed search term: 'klarna x latitude festival 2025'
+2026-06-25 10:31:15,786  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:31:17,275  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:31:27,314  INFO        Meta description filled (150 chars)
+2026-06-25 10:31:28,688  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:31:31,938  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:31:32,948  INFO        Row 63 DONE
+2026-06-25 10:31:32,949  INFO      Row 64/154  |  search: 'launch terms and conditions'
+2026-06-25 10:31:39,128  INFO        Nav item clicked
+2026-06-25 10:31:43,795  INFO        Search field cleared
+2026-06-25 10:31:46,117  INFO        Typed search term: 'launch terms and conditions'
+2026-06-25 10:31:48,140  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:31:49,630  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:31:59,006  INFO        Meta description filled (158 chars)
+2026-06-25 10:32:00,472  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:32:03,113  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:32:04,129  INFO        Row 64 DONE
+2026-06-25 10:32:04,130  INFO      Row 65/154  |  search: 'layaway flights'
+2026-06-25 10:32:10,319  INFO        Nav item clicked
+2026-06-25 10:32:15,009  INFO        Search field cleared
+2026-06-25 10:32:16,355  INFO        Typed search term: 'layaway flights'
+2026-06-25 10:32:18,387  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:32:19,874  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:32:29,084  INFO        Meta description filled (157 chars)
+2026-06-25 10:32:30,468  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:32:33,815  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:32:34,830  INFO        Row 65 DONE
+2026-06-25 10:32:34,831  INFO      Row 66/154  |  search: 'multi stop trip'
+2026-06-25 10:32:40,679  INFO        Nav item clicked
+2026-06-25 10:32:45,328  INFO        Search field cleared
+2026-06-25 10:32:46,693  INFO        Typed search term: 'multi stop trip'
+2026-06-25 10:32:48,723  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:32:50,191  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:32:59,130  INFO        Meta description filled (140 chars)
+2026-06-25 10:33:00,485  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:33:03,519  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:33:04,532  INFO        Row 66 DONE
+2026-06-25 10:33:04,536  INFO      Row 67/154  |  search: 'multiple airlines'
+2026-06-25 10:33:10,900  INFO        Nav item clicked
+2026-06-25 10:33:15,568  INFO        Search field cleared
+2026-06-25 10:33:17,048  INFO        Typed search term: 'multiple airlines'
+2026-06-25 10:33:19,076  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:33:20,375  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:33:51,397  ERROR       Row 67 FAILED: seo.metaDescription field not found
+2026-06-25 10:44:58,224  INFO      Row 68/154  |  search: 'murtala muhammed international airport'
+2026-06-25 10:45:05,090  INFO        Nav item clicked
+2026-06-25 10:45:09,745  INFO        Search field cleared
+2026-06-25 10:45:12,916  INFO        Typed search term: 'murtala muhammed international airport'
+2026-06-25 10:45:14,959  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:45:16,437  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:45:25,943  INFO        Meta description filled (150 chars)
+2026-06-25 10:45:27,308  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:45:30,526  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:45:31,536  INFO        Row 68 DONE
+2026-06-25 10:45:31,538  INFO      Row 69/154  |  search: 'myislandjob'
+2026-06-25 10:45:37,863  INFO        Nav item clicked
+2026-06-25 10:45:42,528  INFO        Search field cleared
+2026-06-25 10:45:43,552  INFO        Typed search term: 'myislandjob'
+2026-06-25 10:45:45,575  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:45:47,037  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:46:18,048  ERROR       Row 69 FAILED: seo.metaDescription field not found
+2026-06-25 10:48:46,785  INFO      Row 70/154  |  search: 'f6s community april 2025'
+2026-06-25 10:48:53,063  INFO        Nav item clicked
+2026-06-25 10:48:57,726  INFO        Search field cleared
+2026-06-25 10:48:59,890  INFO        Typed search term: 'f6s community april 2025'
+2026-06-25 10:49:01,910  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:49:03,344  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:49:11,974  INFO        Meta description filled (152 chars)
+2026-06-25 10:49:13,288  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:49:16,901  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:49:17,915  INFO        Row 70 DONE
+2026-06-25 10:49:17,917  INFO      Row 71/154  |  search: 'fly fairly at finopitch 2025'
+2026-06-25 10:49:24,510  INFO        Nav item clicked
+2026-06-25 10:49:29,203  INFO        Search field cleared
+2026-06-25 10:49:31,610  INFO        Typed search term: 'fly fairly at finopitch 2025'
+2026-06-25 10:49:33,638  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:49:35,090  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:49:43,960  INFO        Meta description filled (145 chars)
+2026-06-25 10:49:45,260  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:49:48,282  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:49:49,303  INFO        Row 71 DONE
+2026-06-25 10:49:49,304  INFO      Row 72/154  |  search: 'payment plans for flights'
+2026-06-25 10:49:55,484  INFO        Nav item clicked
+2026-06-25 10:50:00,156  INFO        Search field cleared
+2026-06-25 10:50:02,257  INFO        Typed search term: 'payment plans for flights'
+2026-06-25 10:50:04,614  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:50:06,124  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:50:16,569  INFO        Meta description filled (146 chars)
+2026-06-25 10:50:17,962  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:50:21,536  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:50:22,548  INFO        Row 72 DONE
+2026-06-25 10:50:22,550  INFO      Row 73/154  |  search: 'affirm'
+2026-06-25 10:50:28,993  INFO        Nav item clicked
+2026-06-25 10:50:33,630  INFO        Search field cleared
+2026-06-25 10:50:34,268  INFO        Typed search term: 'affirm'
+2026-06-25 10:50:36,303  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:50:37,606  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:51:08,616  ERROR       Row 73 FAILED: seo.metaDescription field not found
+2026-06-25 10:51:19,885  INFO      Row 74/154  |  search: 'aftee'
+2026-06-25 10:51:27,252  INFO        Nav item clicked
+2026-06-25 10:51:31,890  INFO        Search field cleared
+2026-06-25 10:51:32,464  INFO        Typed search term: 'aftee'
+2026-06-25 10:51:34,500  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:51:36,154  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:52:06,922  INFO        Meta description filled (159 chars)
+2026-06-25 10:52:08,584  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:52:11,333  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:52:12,351  INFO        Row 74 DONE
+2026-06-25 10:52:12,353  INFO      Row 75/154  |  search: 'afterpay'
+2026-06-25 10:52:19,094  INFO        Nav item clicked
+2026-06-25 10:52:23,759  INFO        Search field cleared
+2026-06-25 10:52:24,587  INFO        Typed search term: 'afterpay'
+2026-06-25 10:52:26,613  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:52:28,014  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:52:53,041  INFO        Meta description filled (132 chars)
+2026-06-25 10:52:54,475  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:52:58,158  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:52:59,174  INFO        Row 75 DONE
+2026-06-25 10:52:59,175  INFO      Row 76/154  |  search: 'alipay'
+2026-06-25 10:53:05,366  INFO        Nav item clicked
+2026-06-25 10:53:10,008  INFO        Search field cleared
+2026-06-25 10:53:10,634  INFO        Typed search term: 'alipay'
+2026-06-25 10:53:12,660  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:53:14,151  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:53:23,848  INFO        Meta description filled (130 chars)
+2026-06-25 10:53:25,213  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:53:28,330  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:53:29,336  INFO        Row 76 DONE
+2026-06-25 10:53:29,337  INFO      Row 77/154  |  search: 'alipay hk'
+2026-06-25 10:53:35,223  INFO        Nav item clicked
+2026-06-25 10:53:39,882  INFO        Search field cleared
+2026-06-25 10:53:40,728  INFO        Typed search term: 'alipay hk'
+2026-06-25 10:53:42,753  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:53:44,226  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:53:53,417  INFO        Meta description filled (130 chars)
+2026-06-25 10:53:54,809  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:53:58,078  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:53:59,094  INFO        Row 77 DONE
+2026-06-25 10:53:59,096  INFO      Row 78/154  |  search: 'alipaycn'
+2026-06-25 10:54:05,370  INFO        Nav item clicked
+2026-06-25 10:54:10,053  INFO        Search field cleared
+2026-06-25 10:54:10,838  INFO        Typed search term: 'alipaycn'
+2026-06-25 10:54:12,870  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:54:14,362  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:54:24,296  INFO        Meta description filled (147 chars)
+2026-06-25 10:54:25,653  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:54:28,765  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:54:29,771  INFO        Row 78 DONE
+2026-06-25 10:54:29,773  INFO      Row 79/154  |  search: 'alipayhk'
+2026-06-25 10:54:36,041  INFO        Nav item clicked
+2026-06-25 10:54:40,698  INFO        Search field cleared
+2026-06-25 10:54:41,515  INFO        Typed search term: 'alipayhk'
+2026-06-25 10:54:43,538  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:54:45,030  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:54:54,766  INFO        Meta description filled (143 chars)
+2026-06-25 10:54:56,145  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:54:59,244  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:55:00,251  INFO        Row 79 DONE
+2026-06-25 10:55:00,252  INFO      Row 80/154  |  search: 'atome'
+2026-06-25 10:55:06,702  INFO        Nav item clicked
+2026-06-25 10:55:11,339  INFO        Search field cleared
+2026-06-25 10:55:11,890  INFO        Typed search term: 'atome'
+2026-06-25 10:55:13,909  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:55:15,207  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:55:35,966  INFO        Meta description filled (129 chars)
+2026-06-25 10:55:37,340  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:55:40,600  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:55:41,608  INFO        Row 80 DONE
+2026-06-25 10:55:41,610  INFO      Row 81/154  |  search: 'billease'
+2026-06-25 10:55:48,122  INFO        Nav item clicked
+2026-06-25 10:55:52,768  INFO        Search field cleared
+2026-06-25 10:55:53,548  INFO        Typed search term: 'billease'
+2026-06-25 10:55:55,571  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:55:57,199  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:56:28,219  ERROR       Row 81 FAILED: seo.metaDescription field not found
+2026-06-25 10:56:46,122  INFO      Row 82/154  |  search: 'binance coin'
+2026-06-25 10:56:52,314  INFO        Nav item clicked
+2026-06-25 10:56:56,968  INFO        Search field cleared
+2026-06-25 10:56:58,090  INFO        Typed search term: 'binance coin'
+2026-06-25 10:57:00,108  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:57:01,631  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:57:11,442  INFO        Meta description filled (146 chars)
+2026-06-25 10:57:12,785  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:57:16,135  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:57:17,148  INFO        Row 82 DONE
+2026-06-25 10:57:17,150  INFO      Row 83/154  |  search: 'bitcoin'
+2026-06-25 10:57:23,451  INFO        Nav item clicked
+2026-06-25 10:57:28,146  INFO        Search field cleared
+2026-06-25 10:57:28,859  INFO        Typed search term: 'bitcoin'
+2026-06-25 10:57:30,887  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:57:32,410  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:57:42,517  INFO        Meta description filled (135 chars)
+2026-06-25 10:57:43,902  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:57:47,067  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:57:48,072  INFO        Row 83 DONE
+2026-06-25 10:57:48,073  INFO      Row 84/154  |  search: 'clearpay'
+2026-06-25 10:57:54,284  INFO        Nav item clicked
+2026-06-25 10:57:58,973  INFO        Search field cleared
+2026-06-25 10:57:59,775  INFO        Typed search term: 'clearpay'
+2026-06-25 10:58:01,798  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:58:03,444  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:58:15,904  INFO        Meta description filled (132 chars)
+2026-06-25 10:58:17,269  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:58:20,555  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:58:21,571  INFO        Row 84 DONE
+2026-06-25 10:58:21,574  INFO      Row 85/154  |  search: 'credpal'
+2026-06-25 10:58:27,783  INFO        Nav item clicked
+2026-06-25 10:58:32,437  INFO        Search field cleared
+2026-06-25 10:58:33,148  INFO        Typed search term: 'credpal'
+2026-06-25 10:58:35,177  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:58:36,657  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:58:46,764  INFO        Meta description filled (131 chars)
+2026-06-25 10:58:48,144  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:58:51,346  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:58:52,359  INFO        Row 85 DONE
+2026-06-25 10:58:52,361  INFO      Row 86/154  |  search: 'crypto'
+2026-06-25 10:58:58,519  INFO        Nav item clicked
+2026-06-25 10:59:03,147  INFO        Search field cleared
+2026-06-25 10:59:03,802  INFO        Typed search term: 'crypto'
+2026-06-25 10:59:05,828  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:59:07,139  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:59:24,091  INFO        Meta description filled (151 chars)
+2026-06-25 10:59:25,606  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 10:59:28,546  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 10:59:29,553  INFO        Row 86 DONE
+2026-06-25 10:59:29,555  INFO      Row 87/154  |  search: 'ethereum'
+2026-06-25 10:59:36,143  INFO        Nav item clicked
+2026-06-25 10:59:40,799  INFO        Search field cleared
+2026-06-25 10:59:41,585  INFO        Typed search term: 'ethereum'
+2026-06-25 10:59:43,818  INFO        Results loaded (matched: [role="option"])
+2026-06-25 10:59:45,376  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 10:59:55,706  INFO        Meta description filled (136 chars)
+2026-06-25 10:59:57,069  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:00:00,539  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:00:01,553  INFO        Row 87 DONE
+2026-06-25 11:00:01,554  INFO      Row 88/154  |  search: 'favepay'
+2026-06-25 11:00:07,842  INFO        Nav item clicked
+2026-06-25 11:00:12,503  INFO        Search field cleared
+2026-06-25 11:00:13,224  INFO        Typed search term: 'favepay'
+2026-06-25 11:00:15,257  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:00:16,740  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:00:25,658  INFO        Meta description filled (131 chars)
+2026-06-25 11:00:27,073  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:00:30,220  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:00:31,227  INFO        Row 88 DONE
+2026-06-25 11:00:31,228  INFO      Row 89/154  |  search: 'fdusd'
+2026-06-25 11:00:37,509  INFO        Nav item clicked
+2026-06-25 11:00:42,158  INFO        Search field cleared
+2026-06-25 11:00:42,718  INFO        Typed search term: 'fdusd'
+2026-06-25 11:00:44,743  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:00:46,258  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:00:56,835  INFO        Meta description filled (153 chars)
+2026-06-25 11:00:58,252  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:01:01,487  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:01:02,500  INFO        Row 89 DONE
+2026-06-25 11:01:02,501  INFO      Row 90/154  |  search: 'flex pay'
+2026-06-25 11:01:08,972  INFO        Nav item clicked
+2026-06-25 11:01:13,630  INFO        Search field cleared
+2026-06-25 11:01:14,423  INFO        Typed search term: 'flex pay'
+2026-06-25 11:01:16,451  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:01:17,757  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:01:35,564  INFO        Meta description filled (132 chars)
+2026-06-25 11:01:36,944  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:01:40,365  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:01:41,380  INFO        Row 90 DONE
+2026-06-25 11:01:41,381  INFO      Row 91/154  |  search: 'gcash'
+2026-06-25 11:01:47,671  INFO        Nav item clicked
+2026-06-25 11:01:52,314  INFO        Search field cleared
+2026-06-25 11:01:52,877  INFO        Typed search term: 'gcash'
+2026-06-25 11:01:54,898  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:01:56,405  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:02:05,868  INFO        Meta description filled (129 chars)
+2026-06-25 11:02:07,263  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:02:10,422  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:02:11,445  INFO        Row 91 DONE
+2026-06-25 11:02:11,446  INFO      Row 92/154  |  search: 'grab'
+2026-06-25 11:02:17,807  INFO        Nav item clicked
+2026-06-25 11:02:22,455  INFO        Search field cleared
+2026-06-25 11:02:22,932  INFO        Typed search term: 'grab'
+2026-06-25 11:02:24,966  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:02:26,561  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:02:57,583  ERROR       Row 92 FAILED: seo.metaDescription field not found
+2026-06-25 11:03:01,343  INFO      Row 93/154  |  search: 'gusd'
+2026-06-25 11:03:07,832  INFO        Nav item clicked
+2026-06-25 11:03:12,488  INFO        Search field cleared
+2026-06-25 11:03:12,979  INFO        Typed search term: 'gusd'
+2026-06-25 11:03:15,014  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:03:16,528  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:03:26,449  INFO        Meta description filled (148 chars)
+2026-06-25 11:03:27,822  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:03:31,392  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:03:32,399  INFO        Row 93 DONE
+2026-06-25 11:03:32,400  INFO      Row 94/154  |  search: 'hoolah'
+2026-06-25 11:03:38,595  INFO        Nav item clicked
+2026-06-25 11:03:43,249  INFO        Search field cleared
+2026-06-25 11:03:43,886  INFO        Typed search term: 'hoolah'
+2026-06-25 11:03:45,910  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:03:47,386  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:03:56,626  INFO        Meta description filled (130 chars)
+2026-06-25 11:03:58,205  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:04:00,856  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:04:01,873  INFO        Row 94 DONE
+2026-06-25 11:04:01,874  INFO      Row 95/154  |  search: 'in3'
+2026-06-25 11:04:08,144  INFO        Nav item clicked
+2026-06-25 11:04:12,815  INFO        Search field cleared
+2026-06-25 11:04:13,219  INFO        Typed search term: 'in3'
+2026-06-25 11:04:15,248  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:04:16,728  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:04:26,413  INFO        Meta description filled (159 chars)
+2026-06-25 11:04:27,794  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:04:30,988  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:04:31,997  INFO        Row 95 DONE
+2026-06-25 11:04:32,000  INFO      Row 96/154  |  search: 'jkopay'
+2026-06-25 11:04:38,254  INFO        Nav item clicked
+2026-06-25 11:04:42,932  INFO        Search field cleared
+2026-06-25 11:04:43,567  INFO        Typed search term: 'jkopay'
+2026-06-25 11:04:45,590  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:04:47,088  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:04:57,043  INFO        Meta description filled (139 chars)
+2026-06-25 11:04:58,437  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:05:01,547  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:05:02,561  INFO        Row 96 DONE
+2026-06-25 11:05:02,562  INFO      Row 97/154  |  search: 'kakaopay'
+2026-06-25 11:05:08,913  INFO        Nav item clicked
+2026-06-25 11:05:13,573  INFO        Search field cleared
+2026-06-25 11:05:14,349  INFO        Typed search term: 'kakaopay'
+2026-06-25 11:05:16,380  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:05:17,889  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:05:27,243  INFO        Meta description filled (142 chars)
+2026-06-25 11:05:28,641  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:05:32,067  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:05:33,078  INFO        Row 97 DONE
+2026-06-25 11:05:33,081  INFO      Row 98/154  |  search: 'klarna'
+2026-06-25 11:05:39,329  INFO        Nav item clicked
+2026-06-25 11:05:43,984  INFO        Search field cleared
+2026-06-25 11:05:44,620  INFO        Typed search term: 'klarna'
+2026-06-25 11:05:46,654  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:05:47,962  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:06:18,982  ERROR       Row 98 FAILED: seo.metaDescription field not found
+2026-06-25 11:07:22,026  INFO      Row 99/154  |  search: 'kredivo ind'
+2026-06-25 11:07:29,200  INFO        Nav item clicked
+2026-06-25 11:07:33,833  INFO        Search field cleared
+2026-06-25 11:07:34,873  INFO        Typed search term: 'kredivo ind'
+2026-06-25 11:07:36,905  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:07:38,396  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:07:48,101  INFO        Meta description filled (158 chars)
+2026-06-25 11:07:49,608  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:07:52,728  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:07:53,740  INFO        Row 99 DONE
+2026-06-25 11:07:53,741  INFO      Row 100/154  |  search: 'kueski'
+2026-06-25 11:08:00,068  INFO        Nav item clicked
+2026-06-25 11:08:04,729  INFO        Search field cleared
+2026-06-25 11:08:05,360  INFO        Typed search term: 'kueski'
+2026-06-25 11:08:07,378  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:08:08,864  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:08:18,306  INFO        Meta description filled (142 chars)
+2026-06-25 11:08:19,709  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:08:22,774  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:08:23,779  INFO        Row 100 DONE
+2026-06-25 11:08:23,781  INFO      Row 101/154  |  search: 'lazypay'
+2026-06-25 11:08:30,063  INFO        Nav item clicked
+2026-06-25 11:08:34,736  INFO        Search field cleared
+2026-06-25 11:08:35,454  INFO        Typed search term: 'lazypay'
+2026-06-25 11:08:37,476  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:08:38,931  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:08:48,128  INFO        Meta description filled (131 chars)
+2026-06-25 11:08:49,488  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:08:52,676  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:08:53,686  INFO        Row 101 DONE
+2026-06-25 11:08:53,687  INFO      Row 102/154  |  search: 'linepay'
+2026-06-25 11:08:59,547  INFO        Nav item clicked
+2026-06-25 11:09:04,200  INFO        Search field cleared
+2026-06-25 11:09:04,914  INFO        Typed search term: 'linepay'
+2026-06-25 11:09:06,941  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:09:08,400  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:09:17,837  INFO        Meta description filled (132 chars)
+2026-06-25 11:09:19,215  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:09:22,437  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:09:23,446  INFO        Row 102 DONE
+2026-06-25 11:09:23,448  INFO      Row 103/154  |  search: 'litecoin'
+2026-06-25 11:09:29,667  INFO        Nav item clicked
+2026-06-25 11:09:34,326  INFO        Search field cleared
+2026-06-25 11:09:35,134  INFO        Typed search term: 'litecoin'
+2026-06-25 11:09:37,179  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:09:38,696  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:09:48,408  INFO        Meta description filled (136 chars)
+2026-06-25 11:09:49,773  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:09:53,429  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:09:54,447  INFO        Row 103 DONE
+2026-06-25 11:09:54,449  INFO      Row 104/154  |  search: 'lusd'
+2026-06-25 11:10:00,274  INFO        Nav item clicked
+2026-06-25 11:10:04,925  INFO        Search field cleared
+2026-06-25 11:10:05,398  INFO        Typed search term: 'lusd'
+2026-06-25 11:10:07,417  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:10:08,921  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:10:18,757  INFO        Meta description filled (145 chars)
+2026-06-25 11:10:20,253  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:10:23,623  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:10:24,640  INFO        Row 104 DONE
+2026-06-25 11:10:24,641  INFO      Row 105/154  |  search: 'mastercard'
+2026-06-25 11:10:31,120  INFO        Nav item clicked
+2026-06-25 11:10:35,773  INFO        Search field cleared
+2026-06-25 11:10:36,737  INFO        Typed search term: 'mastercard'
+2026-06-25 11:10:38,763  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:10:40,263  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:10:50,128  INFO        Meta description filled (129 chars)
+2026-06-25 11:10:51,701  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:10:54,458  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:10:55,471  INFO        Row 105 DONE
+2026-06-25 11:10:55,473  INFO      Row 106/154  |  search: 'mercado pago'
+2026-06-25 11:11:01,897  INFO        Nav item clicked
+2026-06-25 11:11:06,562  INFO        Search field cleared
+2026-06-25 11:11:07,666  INFO        Typed search term: 'mercado pago'
+2026-06-25 11:11:09,693  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:11:11,174  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:11:20,679  INFO        Meta description filled (155 chars)
+2026-06-25 11:11:22,103  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:11:25,217  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:11:26,235  INFO        Row 106 DONE
+2026-06-25 11:11:26,248  INFO      Row 107/154  |  search: 'mercado pago es'
+2026-06-25 11:11:32,897  INFO        Nav item clicked
+2026-06-25 11:11:37,575  INFO        Search field cleared
+2026-06-25 11:11:38,919  INFO        Typed search term: 'mercado pago es'
+2026-06-25 11:11:40,951  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:11:42,423  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:11:51,911  INFO        Meta description filled (134 chars)
+2026-06-25 11:11:53,409  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:11:56,706  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:11:57,720  INFO        Row 107 DONE
+2026-06-25 11:11:57,722  INFO      Row 108/154  |  search: 'naver pay'
+2026-06-25 11:12:03,942  INFO        Nav item clicked
+2026-06-25 11:12:08,603  INFO        Search field cleared
+2026-06-25 11:12:09,502  INFO        Typed search term: 'naver pay'
+2026-06-25 11:12:11,532  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:12:13,039  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:12:22,706  INFO        Meta description filled (133 chars)
+2026-06-25 11:12:24,095  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:12:27,309  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:12:28,319  INFO        Row 108 DONE
+2026-06-25 11:12:28,321  INFO      Row 109/154  |  search: 'naver pay kr'
+2026-06-25 11:12:34,540  INFO        Nav item clicked
+2026-06-25 11:12:39,216  INFO        Search field cleared
+2026-06-25 11:12:40,338  INFO        Typed search term: 'naver pay kr'
+2026-06-25 11:12:42,361  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:12:43,878  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:12:53,391  INFO        Meta description filled (152 chars)
+2026-06-25 11:12:54,892  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:12:57,593  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:12:58,610  INFO        Row 109 DONE
+2026-06-25 11:12:58,612  INFO      Row 110/154  |  search: 'ousd'
+2026-06-25 11:13:04,893  INFO        Nav item clicked
+2026-06-25 11:13:09,562  INFO        Search field cleared
+2026-06-25 11:13:10,043  INFO        Typed search term: 'ousd'
+2026-06-25 11:13:12,073  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:13:13,608  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:13:23,322  INFO        Meta description filled (148 chars)
+2026-06-25 11:13:24,716  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:13:28,227  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:13:29,241  INFO        Row 110 DONE
+2026-06-25 11:13:29,249  INFO      Row 111/154  |  search: 'paidy'
+2026-06-25 11:13:35,511  INFO        Nav item clicked
+2026-06-25 11:13:40,170  INFO        Search field cleared
+2026-06-25 11:13:40,742  INFO        Typed search term: 'paidy'
+2026-06-25 11:13:42,773  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:13:44,401  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:13:54,157  INFO        Meta description filled (129 chars)
+2026-06-25 11:13:55,533  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:13:58,710  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:13:59,719  INFO        Row 111 DONE
+2026-06-25 11:13:59,720  INFO      Row 112/154  |  search: 'payflex'
+2026-06-25 11:14:05,890  INFO        Nav item clicked
+2026-06-25 11:14:10,560  INFO        Search field cleared
+2026-06-25 11:14:11,290  INFO        Typed search term: 'payflex'
+2026-06-25 11:14:13,320  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:14:14,789  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:14:24,933  INFO        Meta description filled (131 chars)
+2026-06-25 11:14:26,297  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:14:29,386  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:14:30,400  INFO        Row 112 DONE
+2026-06-25 11:14:30,401  INFO      Row 113/154  |  search: 'paynow'
+2026-06-25 11:14:36,639  INFO        Nav item clicked
+2026-06-25 11:14:41,298  INFO        Search field cleared
+2026-06-25 11:14:41,918  INFO        Typed search term: 'paynow'
+2026-06-25 11:14:43,938  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:14:45,432  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:14:54,483  INFO        Meta description filled (130 chars)
+2026-06-25 11:14:55,856  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:14:58,997  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:15:00,006  INFO        Row 113 DONE
+2026-06-25 11:15:00,008  INFO      Row 114/154  |  search: 'paypal'
+2026-06-25 11:15:06,457  INFO        Nav item clicked
+2026-06-25 11:15:11,123  INFO        Search field cleared
+2026-06-25 11:15:11,747  INFO        Typed search term: 'paypal'
+2026-06-25 11:15:13,770  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:15:15,295  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:15:24,954  INFO        Meta description filled (130 chars)
+2026-06-25 11:15:26,323  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:15:29,399  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:15:30,407  INFO        Row 114 DONE
+2026-06-25 11:15:30,409  INFO      Row 115/154  |  search: 'paypay'
+2026-06-25 11:15:36,235  INFO        Nav item clicked
+2026-06-25 11:15:40,904  INFO        Search field cleared
+2026-06-25 11:15:41,526  INFO        Typed search term: 'paypay'
+2026-06-25 11:15:43,558  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:15:45,025  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:15:54,846  INFO        Meta description filled (130 chars)
+2026-06-25 11:15:56,207  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:15:59,343  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:16:00,355  INFO        Row 115 DONE
+2026-06-25 11:16:00,357  INFO      Row 116/154  |  search: 'paysquad'
+2026-06-25 11:16:06,701  INFO        Nav item clicked
+2026-06-25 11:16:11,375  INFO        Search field cleared
+2026-06-25 11:16:12,177  INFO        Typed search term: 'paysquad'
+2026-06-25 11:16:14,196  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:16:15,704  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:16:24,804  INFO        Meta description filled (155 chars)
+2026-06-25 11:16:26,138  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:16:29,550  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:16:30,562  INFO        Row 116 DONE
+2026-06-25 11:16:30,564  INFO      Row 117/154  |  search: 'paytm'
+2026-06-25 11:16:36,700  INFO        Nav item clicked
+2026-06-25 11:16:41,342  INFO        Search field cleared
+2026-06-25 11:16:41,915  INFO        Typed search term: 'paytm'
+2026-06-25 11:16:43,945  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:16:45,423  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:16:54,544  INFO        Meta description filled (129 chars)
+2026-06-25 11:16:55,925  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:16:59,094  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:17:00,102  INFO        Row 117 DONE
+2026-06-25 11:17:00,103  INFO      Row 118/154  |  search: 'postpay'
+2026-06-25 11:17:06,267  INFO        Nav item clicked
+2026-06-25 11:17:10,909  INFO        Search field cleared
+2026-06-25 11:17:11,632  INFO        Typed search term: 'postpay'
+2026-06-25 11:17:13,663  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:17:15,156  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:17:24,108  INFO        Meta description filled (131 chars)
+2026-06-25 11:17:25,448  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:17:28,661  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:17:29,675  INFO        Row 118 DONE
+2026-06-25 11:17:29,677  INFO      Row 119/154  |  search: 'pyusd'
+2026-06-25 11:17:35,621  INFO        Nav item clicked
+2026-06-25 11:17:40,264  INFO        Search field cleared
+2026-06-25 11:17:40,828  INFO        Typed search term: 'pyusd'
+2026-06-25 11:17:42,851  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:17:44,315  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:17:54,287  INFO        Meta description filled (146 chars)
+2026-06-25 11:17:55,670  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:17:58,914  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:17:59,921  INFO        Row 119 DONE
+2026-06-25 11:17:59,923  INFO      Row 120/154  |  search: 'ripple'
+2026-06-25 11:18:08,147  INFO        Nav item clicked
+2026-06-25 11:18:12,834  INFO        Search field cleared
+2026-06-25 11:18:13,460  INFO        Typed search term: 'ripple'
+2026-06-25 11:18:15,496  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:18:17,090  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:18:28,561  INFO        Meta description filled (140 chars)
+2026-06-25 11:18:30,361  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:18:33,849  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:18:34,865  INFO        Row 120 DONE
+2026-06-25 11:18:34,871  INFO      Row 121/154  |  search: 'scalapay'
+2026-06-25 11:18:43,829  INFO        Nav item clicked
+2026-06-25 11:18:48,502  INFO        Search field cleared
+2026-06-25 11:18:49,293  INFO        Typed search term: 'scalapay'
+2026-06-25 11:18:51,314  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:18:52,823  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:19:02,792  INFO        Meta description filled (132 chars)
+2026-06-25 11:19:04,185  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:19:07,583  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:19:08,588  INFO        Row 121 DONE
+2026-06-25 11:19:08,590  INFO      Row 122/154  |  search: 'shopeepay'
+2026-06-25 11:19:15,116  INFO        Nav item clicked
+2026-06-25 11:19:19,750  INFO        Search field cleared
+2026-06-25 11:19:20,650  INFO        Typed search term: 'shopeepay'
+2026-06-25 11:19:22,677  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:19:24,189  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:19:33,761  INFO        Meta description filled (145 chars)
+2026-06-25 11:19:35,131  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:19:38,205  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:19:39,214  INFO        Row 122 DONE
+2026-06-25 11:19:39,216  INFO      Row 123/154  |  search: 'splitit'
+2026-06-25 11:19:45,591  INFO        Nav item clicked
+2026-06-25 11:19:50,261  INFO        Search field cleared
+2026-06-25 11:19:50,998  INFO        Typed search term: 'splitit'
+2026-06-25 11:19:53,021  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:19:54,511  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:20:04,389  INFO        Meta description filled (131 chars)
+2026-06-25 11:20:05,760  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:20:08,919  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:20:09,934  INFO        Row 123 DONE
+2026-06-25 11:20:09,936  INFO      Row 124/154  |  search: 'spotii'
+2026-06-25 11:20:16,438  INFO        Nav item clicked
+2026-06-25 11:20:21,098  INFO        Search field cleared
+2026-06-25 11:20:21,747  INFO        Typed search term: 'spotii'
+2026-06-25 11:20:23,776  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:20:25,259  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:20:35,219  INFO        Meta description filled (130 chars)
+2026-06-25 11:20:36,599  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:20:39,918  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:20:40,929  INFO        Row 124 DONE
+2026-06-25 11:20:40,930  INFO      Row 125/154  |  search: 'tabby'
+2026-06-25 11:20:47,221  INFO        Nav item clicked
+2026-06-25 11:20:51,892  INFO        Search field cleared
+2026-06-25 11:20:52,464  INFO        Typed search term: 'tabby'
+2026-06-25 11:20:54,494  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:20:55,809  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:21:26,832  ERROR       Row 125 FAILED: seo.metaDescription field not found
+2026-06-25 11:22:50,059  INFO      Row 126/154  |  search: 'tamara'
+2026-06-25 11:22:56,871  INFO        Nav item clicked
+2026-06-25 11:23:01,530  INFO        Search field cleared
+2026-06-25 11:23:02,184  INFO        Typed search term: 'tamara'
+2026-06-25 11:23:04,218  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:23:05,718  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:23:15,229  INFO        Meta description filled (130 chars)
+2026-06-25 11:23:16,596  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:23:19,705  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:23:20,717  INFO        Row 126 DONE
+2026-06-25 11:23:20,718  INFO      Row 127/154  |  search: 'tusd'
+2026-06-25 11:23:27,251  INFO        Nav item clicked
+2026-06-25 11:23:31,905  INFO        Search field cleared
+2026-06-25 11:23:32,401  INFO        Typed search term: 'tusd'
+2026-06-25 11:23:34,424  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:23:35,921  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:23:45,940  INFO        Meta description filled (142 chars)
+2026-06-25 11:23:47,503  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:23:50,794  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:23:51,800  INFO        Row 127 DONE
+2026-06-25 11:23:51,801  INFO      Row 128/154  |  search: 'twisto'
+2026-06-25 11:23:57,711  INFO        Nav item clicked
+2026-06-25 11:24:02,365  INFO        Search field cleared
+2026-06-25 11:24:03,007  INFO        Typed search term: 'twisto'
+2026-06-25 11:24:05,035  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:24:06,508  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:24:16,466  INFO        Meta description filled (148 chars)
+2026-06-25 11:24:17,836  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:24:20,942  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:24:21,952  INFO        Row 128 DONE
+2026-06-25 11:24:21,954  INFO      Row 129/154  |  search: 'twistopl'
+2026-06-25 11:24:28,369  INFO        Nav item clicked
+2026-06-25 11:24:33,020  INFO        Search field cleared
+2026-06-25 11:24:33,804  INFO        Typed search term: 'twistopl'
+2026-06-25 11:24:35,825  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:24:37,307  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:24:46,699  INFO        Meta description filled (140 chars)
+2026-06-25 11:24:48,218  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:24:51,245  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:24:52,273  INFO        Row 129 DONE
+2026-06-25 11:24:52,275  INFO      Row 130/154  |  search: 'usdc'
+2026-06-25 11:24:58,368  INFO        Nav item clicked
+2026-06-25 11:25:03,022  INFO        Search field cleared
+2026-06-25 11:25:03,497  INFO        Typed search term: 'usdc'
+2026-06-25 11:25:05,596  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:25:07,147  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:25:17,535  INFO        Meta description filled (155 chars)
+2026-06-25 11:25:18,997  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:25:23,848  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:25:24,855  INFO        Row 130 DONE
+2026-06-25 11:25:24,856  INFO      Row 131/154  |  search: 'usdp'
+2026-06-25 11:25:31,284  INFO        Nav item clicked
+2026-06-25 11:25:35,947  INFO        Search field cleared
+2026-06-25 11:25:36,432  INFO        Typed search term: 'usdp'
+2026-06-25 11:25:38,465  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:25:39,961  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:25:50,387  INFO        Meta description filled (145 chars)
+2026-06-25 11:25:51,795  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:25:55,009  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:25:56,019  INFO        Row 131 DONE
+2026-06-25 11:25:56,020  INFO      Row 132/154  |  search: 'usdt'
+2026-06-25 11:26:01,835  INFO        Nav item clicked
+2026-06-25 11:26:06,476  INFO        Search field cleared
+2026-06-25 11:26:06,965  INFO        Typed search term: 'usdt'
+2026-06-25 11:26:08,987  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:26:10,500  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:26:21,715  INFO        Meta description filled (155 chars)
+2026-06-25 11:26:23,094  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:26:26,392  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:26:27,400  INFO        Row 132 DONE
+2026-06-25 11:26:27,401  INFO      Row 133/154  |  search: 'valu'
+2026-06-25 11:26:33,805  INFO        Nav item clicked
+2026-06-25 11:26:38,465  INFO        Search field cleared
+2026-06-25 11:26:38,949  INFO        Typed search term: 'valu'
+2026-06-25 11:26:40,979  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:26:42,564  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:26:52,270  INFO        Meta description filled (158 chars)
+2026-06-25 11:26:53,660  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:26:56,792  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:26:57,812  INFO        Row 133 DONE
+2026-06-25 11:26:57,814  INFO      Row 134/154  |  search: 'visa'
+2026-06-25 11:27:04,305  INFO        Nav item clicked
+2026-06-25 11:27:09,009  INFO        Search field cleared
+2026-06-25 11:27:09,495  INFO        Typed search term: 'visa'
+2026-06-25 11:27:11,523  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:27:13,043  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:27:22,910  INFO        Meta description filled (158 chars)
+2026-06-25 11:27:24,293  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:27:27,723  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:27:28,733  INFO        Row 134 DONE
+2026-06-25 11:27:28,734  INFO      Row 135/154  |  search: 'wechat'
+2026-06-25 11:27:34,708  INFO        Nav item clicked
+2026-06-25 11:27:39,368  INFO        Search field cleared
+2026-06-25 11:27:40,016  INFO        Typed search term: 'wechat'
+2026-06-25 11:27:42,035  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:27:43,541  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:27:53,061  INFO        Meta description filled (130 chars)
+2026-06-25 11:27:54,459  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:27:57,568  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:27:58,582  INFO        Row 135 DONE
+2026-06-25 11:27:58,583  INFO      Row 136/154  |  search: 'wechatpay cn'
+2026-06-25 11:28:04,959  INFO        Nav item clicked
+2026-06-25 11:28:09,628  INFO        Search field cleared
+2026-06-25 11:28:10,737  INFO        Typed search term: 'wechatpay cn'
+2026-06-25 11:28:12,771  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:28:14,266  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:28:23,448  INFO        Meta description filled (133 chars)
+2026-06-25 11:28:24,830  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:28:27,900  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:28:28,909  INFO        Row 136 DONE
+2026-06-25 11:28:28,911  INFO      Row 137/154  |  search: 'zilch'
+2026-06-25 11:28:35,361  INFO        Nav item clicked
+2026-06-25 11:28:40,011  INFO        Search field cleared
+2026-06-25 11:28:40,570  INFO        Typed search term: 'zilch'
+2026-06-25 11:28:42,632  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:28:44,142  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:28:53,894  INFO        Meta description filled (129 chars)
+2026-06-25 11:28:55,266  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:28:58,516  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:28:59,523  INFO        Row 137 DONE
+2026-06-25 11:28:59,526  INFO      Row 138/154  |  search: 'zip'
+2026-06-25 11:29:05,796  INFO        Nav item clicked
+2026-06-25 11:29:10,476  INFO        Search field cleared
+2026-06-25 11:29:10,877  INFO        Typed search term: 'zip'
+2026-06-25 11:29:12,905  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:29:14,677  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:29:45,697  ERROR       Row 138 FAILED: seo.metaDescription field not found
+2026-06-25 11:31:32,770  INFO      Row 139/154  |  search: 'porto airport opo'
+2026-06-25 11:31:39,581  INFO        Nav item clicked
+2026-06-25 11:31:44,256  INFO        Search field cleared
+2026-06-25 11:31:45,747  INFO        Typed search term: 'porto airport opo'
+2026-06-25 11:31:47,768  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:31:49,260  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:31:59,077  INFO        Meta description filled (150 chars)
+2026-06-25 11:32:00,486  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:32:03,548  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:32:04,566  INFO        Row 139 DONE
+2026-06-25 11:32:04,568  INFO      Row 140/154  |  search: 'privacy policy'
+2026-06-25 11:32:10,944  INFO        Nav item clicked
+2026-06-25 11:32:15,618  INFO        Search field cleared
+2026-06-25 11:32:16,905  INFO        Typed search term: 'privacy policy'
+2026-06-25 11:32:18,932  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:32:20,449  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:32:30,223  INFO        Meta description filled (143 chars)
+2026-06-25 11:32:31,605  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:32:34,680  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:32:35,703  INFO        Row 140 DONE
+2026-06-25 11:32:35,706  INFO      Row 141/154  |  search: 'same day flights'
+2026-06-25 11:32:41,995  INFO        Nav item clicked
+2026-06-25 11:32:46,663  INFO        Search field cleared
+2026-06-25 11:32:48,077  INFO        Typed search term: 'same day flights'
+2026-06-25 11:32:50,096  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:32:51,581  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:33:01,345  INFO        Meta description filled (151 chars)
+2026-06-25 11:33:02,712  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:33:05,842  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:33:06,856  INFO        Row 141 DONE
+2026-06-25 11:33:06,857  INFO      Row 142/154  |  search: 'saudi arabia flight alcohol rules'
+2026-06-25 11:33:12,673  INFO        Nav item clicked
+2026-06-25 11:33:17,324  INFO        Search field cleared
+2026-06-25 11:33:20,130  INFO        Typed search term: 'saudi arabia flight alcohol rules'
+2026-06-25 11:33:22,155  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:33:23,640  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:33:32,518  INFO        Meta description filled (131 chars)
+2026-06-25 11:33:34,050  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:33:36,803  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:33:37,811  INFO        Row 142 DONE
+2026-06-25 11:33:37,814  INFO      Row 143/154  |  search: 'shopback'
+2026-06-25 11:33:43,954  INFO        Nav item clicked
+2026-06-25 11:33:48,601  INFO        Search field cleared
+2026-06-25 11:33:49,373  INFO        Typed search term: 'shopback'
+2026-06-25 11:33:51,392  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:33:52,871  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:34:02,321  INFO        Meta description filled (156 chars)
+2026-06-25 11:34:03,717  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:34:06,936  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:34:07,948  INFO        Row 143 DONE
+2026-06-25 11:34:07,949  INFO      Row 144/154  |  search: 'shwe bank'
+2026-06-25 11:34:13,880  INFO        Nav item clicked
+2026-06-25 11:34:18,529  INFO        Search field cleared
+2026-06-25 11:34:19,391  INFO        Typed search term: 'shwe bank'
+2026-06-25 11:34:21,422  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:34:22,910  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:34:32,050  INFO        Meta description filled (153 chars)
+2026-06-25 11:34:33,400  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:34:36,452  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:34:37,462  INFO        Row 144 DONE
+2026-06-25 11:34:37,463  INFO      Row 145/154  |  search: "solo female traveler's guide to saudi arabia"
+2026-06-25 11:34:43,671  INFO        Nav item clicked
+2026-06-25 11:34:48,326  INFO        Search field cleared
+2026-06-25 11:34:51,879  INFO        Typed search term: "solo female traveler's guide to saudi arabia"
+2026-06-25 11:34:53,908  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:34:55,388  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:35:04,793  INFO        Meta description filled (145 chars)
+2026-06-25 11:35:06,164  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:35:09,350  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:35:10,361  INFO        Row 145 DONE
+2026-06-25 11:35:10,362  INFO      Row 146/154  |  search: 'terms of service'
+2026-06-25 11:35:16,758  INFO        Nav item clicked
+2026-06-25 11:35:21,396  INFO        Search field cleared
+2026-06-25 11:35:22,839  INFO        Typed search term: 'terms of service'
+2026-06-25 11:35:24,874  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:35:26,381  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:35:35,454  INFO        Meta description filled (148 chars)
+2026-06-25 11:35:36,820  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:35:40,007  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:35:41,020  INFO        Row 146 DONE
+2026-06-25 11:35:41,022  INFO      Row 147/154  |  search: 'the ultimate guide to booking red eye flights'
+2026-06-25 11:35:47,259  INFO        Nav item clicked
+2026-06-25 11:35:51,927  INFO        Search field cleared
+2026-06-25 11:35:55,589  INFO        Typed search term: 'the ultimate guide to booking red eye flights'
+2026-06-25 11:35:57,606  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:35:59,076  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:36:08,048  INFO        Meta description filled (144 chars)
+2026-06-25 11:36:09,654  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:36:12,887  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:36:13,900  INFO        Row 147 DONE
+2026-06-25 11:36:13,901  INFO      Row 148/154  |  search: 'top 10 safest airlines for 2025'
+2026-06-25 11:36:20,208  INFO        Nav item clicked
+2026-06-25 11:36:24,943  INFO        Search field cleared
+2026-06-25 11:36:27,537  INFO        Typed search term: 'top 10 safest airlines for 2025'
+2026-06-25 11:36:29,557  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:36:31,028  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:36:40,187  INFO        Meta description filled (156 chars)
+2026-06-25 11:36:41,573  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:36:45,119  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:36:46,130  INFO        Row 148 DONE
+2026-06-25 11:36:46,132  INFO      Row 149/154  |  search: 'toronto pearson international airport'
+2026-06-25 11:36:52,118  INFO        Nav item clicked
+2026-06-25 11:36:56,794  INFO        Search field cleared
+2026-06-25 11:36:59,966  INFO        Typed search term: 'toronto pearson international airport'
+2026-06-25 11:37:01,991  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:37:03,470  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:37:13,431  INFO        Meta description filled (146 chars)
+2026-06-25 11:37:14,835  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:37:18,058  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:37:19,079  INFO        Row 149 DONE
+2026-06-25 11:37:19,080  INFO      Row 150/154  |  search: 'uk domestic flights'
+2026-06-25 11:37:25,364  INFO        Nav item clicked
+2026-06-25 11:37:30,044  INFO        Search field cleared
+2026-06-25 11:37:31,695  INFO        Typed search term: 'uk domestic flights'
+2026-06-25 11:37:33,718  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:37:35,187  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:37:44,695  INFO        Meta description filled (153 chars)
+2026-06-25 11:37:46,080  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:37:49,228  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:37:50,243  INFO        Row 150 DONE
+2026-06-25 11:37:50,245  INFO      Row 151/154  |  search: 'ultimate guide to book flights using crypto'
+2026-06-25 11:37:56,089  INFO        Nav item clicked
+2026-06-25 11:38:00,722  INFO        Search field cleared
+2026-06-25 11:38:04,272  INFO        Typed search term: 'ultimate guide to book flights using crypto'
+2026-06-25 11:38:06,298  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:38:07,773  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:38:17,234  INFO        Meta description filled (140 chars)
+2026-06-25 11:38:18,658  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:38:22,360  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:38:23,374  INFO        Row 151 DONE
+2026-06-25 11:38:23,376  INFO      Row 152/154  |  search: 'us international airports near me'
+2026-06-25 11:38:29,658  INFO        Nav item clicked
+2026-06-25 11:38:34,317  INFO        Search field cleared
+2026-06-25 11:38:37,113  INFO        Typed search term: 'us international airports near me'
+2026-06-25 11:38:39,145  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:38:40,621  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:38:50,315  INFO        Meta description filled (157 chars)
+2026-06-25 11:38:51,692  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:38:54,944  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:38:55,958  INFO        Row 152 DONE
+2026-06-25 11:38:55,960  INFO      Row 153/154  |  search: 'ways to pay'
+2026-06-25 11:39:02,366  INFO        Nav item clicked
+2026-06-25 11:39:07,042  INFO        Search field cleared
+2026-06-25 11:39:08,063  INFO        Typed search term: 'ways to pay'
+2026-06-25 11:39:10,088  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:39:11,687  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:39:42,704  ERROR       Row 153 FAILED: seo.metaDescription field not found
+2026-06-25 11:41:24,940  INFO      Row 154/154  |  search: 'what to do during a short layover'
+2026-06-25 11:41:31,576  INFO        Nav item clicked
+2026-06-25 11:41:36,238  INFO        Search field cleared
+2026-06-25 11:41:39,033  INFO        Typed search term: 'what to do during a short layover'
+2026-06-25 11:41:41,051  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:41:42,564  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:41:52,217  INFO        Meta description filled (147 chars)
+2026-06-25 11:41:53,576  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:41:56,805  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:41:57,818  INFO        Row 154 DONE
+2026-06-25 11:41:57,819  INFO      Done  |  OK=135  Skip=6  Fail=13

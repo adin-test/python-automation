@@ -1,0 +1,456 @@
+2026-06-26 10:46:08,307 - INFO - === FlyFairly Meta Description Uploader Started ===
+2026-06-26 10:46:08,531 - INFO - Loaded 858 rows. Columns: ['URL', 'City', 'Optimized Meta', 'Language']
+2026-06-26 10:46:12,242 - INFO - Browser started
+2026-06-26 10:46:12,243 - INFO - Navigating to CMS login page
+2026-06-26 10:46:18,443 - INFO - Login submitted — waiting for CMS to load
+2026-06-26 10:46:24,195 - INFO - Login confirmed — starting automation.
+2026-06-26 10:46:24,198 - INFO - 
+=======================================================
+2026-06-26 10:46:24,198 - INFO - Row 1/858 | dominica [de]
+2026-06-26 10:46:24,199 - INFO - =======================================================
+2026-06-26 10:46:24,199 - INFO - Row 0: searching for 'dominica' [de]
+2026-06-26 10:46:59,160 - ERROR - FAILED   row 1 | 'dominica' — Save button failed: Message: 
+
+2026-06-26 10:47:00,165 - INFO - 
+=======================================================
+2026-06-26 10:47:00,165 - INFO - Row 2/858 | xi'an [my]
+2026-06-26 10:47:00,166 - INFO - =======================================================
+2026-06-26 10:47:00,166 - INFO - Row 1: searching for 'xi'an' [my]
+2026-06-26 10:47:06,594 - ERROR - FAILED   row 2 | 'xi'an' — First result row not clickable: Message: invalid selector: Unable to locate an element with the xpath expression //table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')]' is not a valid XPath expression.
+  (Session info: chrome=149.0.7827.197); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7a1465]
+	chromedriver!(No symbol) [0x7a34ca]
+	chromedriver!(No symbol) [0x7a3558]
+	chromedriver!(No symbol) [0x7e36a0]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:47:07,596 - INFO - 
+=======================================================
+2026-06-26 10:47:07,597 - INFO - Row 3/858 | gabon [nl]
+2026-06-26 10:47:07,599 - INFO - =======================================================
+2026-06-26 10:47:07,599 - INFO - Row 2: searching for 'gabon' [nl]
+2026-06-26 10:47:40,388 - ERROR - FAILED   row 3 | 'gabon' — Save button failed: Message: 
+
+2026-06-26 10:47:41,392 - INFO - 
+=======================================================
+2026-06-26 10:47:41,393 - INFO - Row 4/858 | timor leste [pt-pt]
+2026-06-26 10:47:41,393 - INFO - =======================================================
+2026-06-26 10:47:41,395 - INFO - Row 3: searching for 'timor leste' [pt-pt]
+2026-06-26 10:48:07,757 - ERROR - FAILED   row 4 | 'timor leste' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:48:08,760 - INFO - 
+=======================================================
+2026-06-26 10:48:08,761 - INFO - Row 5/858 | bahamas (the) [fr]
+2026-06-26 10:48:08,762 - INFO - =======================================================
+2026-06-26 10:48:08,762 - INFO - Row 4: searching for 'bahamas (the)' [fr]
+2026-06-26 10:48:43,200 - ERROR - FAILED   row 5 | 'bahamas (the)' — Save button failed: Message: 
+
+2026-06-26 10:48:43,201 - INFO - Progress: 0/858 | Failed: 5 | Skipped: 0 | ETA: 0.0 min
+2026-06-26 10:48:44,203 - INFO - 
+=======================================================
+2026-06-26 10:48:44,204 - INFO - Row 6/858 | cabo verde f [de]
+2026-06-26 10:48:44,205 - INFO - =======================================================
+2026-06-26 10:48:44,205 - INFO - Row 5: searching for 'cabo verde f' [de]
+2026-06-26 10:49:10,538 - ERROR - FAILED   row 6 | 'cabo verde f' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:49:11,542 - INFO - 
+=======================================================
+2026-06-26 10:49:11,543 - INFO - Row 7/858 | guinea bissau [pt-br]
+2026-06-26 10:49:11,544 - INFO - =======================================================
+2026-06-26 10:49:11,544 - INFO - Row 6: searching for 'guinea bissau' [pt-br]
+2026-06-26 10:49:37,841 - ERROR - FAILED   row 7 | 'guinea bissau' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:49:38,843 - INFO - 
+=======================================================
+2026-06-26 10:49:38,844 - INFO - Row 8/858 | saint helena ascension island tristan da cunha [fr]
+2026-06-26 10:49:38,844 - INFO - =======================================================
+2026-06-26 10:49:38,845 - INFO - Row 7: searching for 'saint helena ascension island tristan da cunha' [fr]
+2026-06-26 10:50:05,202 - ERROR - FAILED   row 8 | 'saint helena ascension island tristan da cunha' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:50:06,207 - INFO - 
+=======================================================
+2026-06-26 10:50:06,209 - INFO - Row 9/858 | saint helena ascension island tristan da cunha [pt-br]
+2026-06-26 10:50:06,210 - INFO - =======================================================
+2026-06-26 10:50:06,210 - INFO - Row 8: searching for 'saint helena ascension island tristan da cunha' [pt-br]
+2026-06-26 10:50:32,745 - ERROR - FAILED   row 9 | 'saint helena ascension island tristan da cunha' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:50:33,748 - INFO - 
+=======================================================
+2026-06-26 10:50:33,751 - INFO - Row 10/858 | bahamas the [ar]
+2026-06-26 10:50:33,751 - INFO - =======================================================
+2026-06-26 10:50:33,752 - INFO - Row 9: searching for 'bahamas the' [ar]
+2026-06-26 10:51:00,047 - ERROR - FAILED   row 10 | 'bahamas the' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:00,050 - INFO - Progress: 0/858 | Failed: 10 | Skipped: 0 | ETA: 0.0 min
+2026-06-26 10:51:01,051 - INFO - 
+=======================================================
+2026-06-26 10:51:01,052 - INFO - Row 11/858 | r union [it]
+2026-06-26 10:51:01,052 - INFO - =======================================================
+2026-06-26 10:51:01,052 - INFO - Row 10: searching for 'r union' [it]
+2026-06-26 10:51:23,845 - INFO - Interrupted by user
+2026-06-26 10:51:23,848 - INFO - 
+=======================================================
+2026-06-26 10:51:23,848 - INFO - FINAL STATS
+2026-06-26 10:51:23,849 - INFO - Progress: 0/858 | Failed: 10 | Skipped: 0 | ETA: 0.0 min
+2026-06-26 10:51:23,849 - ERROR - 
+=======================================================
+2026-06-26 10:51:23,850 - ERROR - NEEDS RESUBMISSION — 10 FAILED
+2026-06-26 10:51:23,850 - ERROR - =======================================================
+2026-06-26 10:51:23,850 - ERROR -   Row    1  |  dominica
+2026-06-26 10:51:23,850 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 10:51:23,853 - ERROR -   Row    2  |  xi'an
+2026-06-26 10:51:23,853 - ERROR -            Reason: First result row not clickable: Message: invalid selector: Unable to locate an element with the xpath expression //table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')]' is not a valid XPath expression.
+  (Session info: chrome=149.0.7827.197); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7a1465]
+	chromedriver!(No symbol) [0x7a34ca]
+	chromedriver!(No symbol) [0x7a3558]
+	chromedriver!(No symbol) [0x7e36a0]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,855 - ERROR -   Row    3  |  gabon
+2026-06-26 10:51:23,855 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 10:51:23,856 - ERROR -   Row    4  |  timor leste
+2026-06-26 10:51:23,857 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,857 - ERROR -   Row    5  |  bahamas (the)
+2026-06-26 10:51:23,858 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 10:51:23,858 - ERROR -   Row    6  |  cabo verde f
+2026-06-26 10:51:23,859 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,860 - ERROR -   Row    7  |  guinea bissau
+2026-06-26 10:51:23,860 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,861 - ERROR -   Row    8  |  saint helena ascension island tristan da cunha
+2026-06-26 10:51:23,861 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,861 - ERROR -   Row    9  |  saint helena ascension island tristan da cunha
+2026-06-26 10:51:23,861 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,862 - ERROR -   Row   10  |  bahamas the
+2026-06-26 10:51:23,862 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 10:51:23,862 - ERROR - =======================================================
+2026-06-26 10:51:23,864 - INFO - Resubmit list saved to: logs/resubmit_20260626_105123.txt

@@ -1,0 +1,37 @@
+2026-06-25 00:56:55,658  INFO      Loaded 161 rows from meta_data.xlsx
+2026-06-25 00:56:55,676  INFO      Resumed progress — 0 rows already done
+2026-06-25 00:56:56,802  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 00:57:32,705  INFO      Login confirmed — starting automation
+2026-06-25 00:57:32,707  INFO      Row 1/161  |  search: '5 reasons bnpl is perfect for young travelers'
+2026-06-25 00:57:37,569  INFO        Nav item clicked
+2026-06-25 00:57:38,178  INFO        Search field cleared
+2026-06-25 00:57:41,778  INFO        Typed search term: '5 reasons bnpl is perfect for young travelers'
+2026-06-25 00:57:41,794  INFO        Results loaded (matched: [role="option"])
+2026-06-25 00:58:11,937  ERROR       Row 1 FAILED: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("[role=\"option\"]").first
+    - locator resolved to <li data-as="li" tabindex="-1" role="option" data-index="0" data-ui="Stack" id=":re:-item-0" aria-posinset="1" aria-setsize="20" class="StyledBox-sc-1hhky9f-0 hqlGaz StyledStack-sc-8dpfq2-0 lyHTj">…</li>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div data-as="div" data-ui="Card" data-scheme="light" data-tone="default" class="StyledBox-sc-1hhky9f-0 hqlGaz StyledCard-sc-osnro2-0 dzbAvX sc-eQaGpr hMtgL"></div> from <div data-portal="">…</div> subtree intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <div data-as="div" data-ui="Card" data-scheme="light" data-tone="default" class="StyledBox-sc-1hhky9f-0 hqlGaz StyledCard-sc-osnro2-0 dzbAvX sc-eQaGpr hMtgL"></div> from <div data-portal="">…</div> subtree intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <div data-as="div" data-ui="Card" data-scheme="light" data-tone="default" class="StyledBox-sc-1hhky9f-0 hqlGaz StyledCard-sc-osnro2-0 dzbAvX sc-eQaGpr hMtgL"></div> from <div data-portal="">…</div> subtree intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+2026-06-25 01:00:03,261  INFO      Done  |  OK=0  Skip=0  Fail=1

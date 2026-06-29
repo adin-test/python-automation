@@ -1,0 +1,2237 @@
+2026-06-26 15:02:43,921 - INFO - === FlyFairly Meta Description Uploader Started ===
+2026-06-26 15:02:46,715 - INFO - Loaded 310 rows. Columns: ['URL', 'City', 'Optimized Meta', 'Language']
+2026-06-26 15:02:51,683 - INFO - Browser started
+2026-06-26 15:02:51,684 - INFO - Navigating to CMS login page
+2026-06-26 15:03:05,138 - INFO - Login submitted — waiting for CMS to load
+2026-06-26 15:03:11,945 - INFO - Login confirmed — starting automation.
+2026-06-26 15:03:11,947 - INFO - SKIPPED  row 1 | 'french polynesia' [ar] — already completed in a previous run
+2026-06-26 15:03:11,948 - INFO - SKIPPED  row 2 | 'somalia' [de] — already completed in a previous run
+2026-06-26 15:03:11,951 - INFO - SKIPPED  row 3 | 'paraguay' [pt-pt] — already completed in a previous run
+2026-06-26 15:03:11,951 - INFO - SKIPPED  row 4 | 'viet nam' [es-es] — already completed in a previous run
+2026-06-26 15:03:11,952 - INFO - SKIPPED  row 5 | 'zimbabwe' [pt-br] — already completed in a previous run
+2026-06-26 15:03:11,954 - INFO - SKIPPED  row 6 | 'mali' [de] — already completed in a previous run
+2026-06-26 15:03:11,955 - INFO - 
+=======================================================
+2026-06-26 15:03:11,955 - INFO - Row 7/310 | lithuania [en]
+2026-06-26 15:03:11,956 - INFO - =======================================================
+2026-06-26 15:03:11,956 - INFO - Row 6: searching for 'lithuania' [en]
+2026-06-26 15:03:34,757 - INFO - Row 6: saved successfully
+2026-06-26 15:03:34,766 - INFO - SUCCESS  row 7 | 'lithuania'
+2026-06-26 15:03:35,768 - INFO - SKIPPED  row 8 | 'guam' [ms] — already completed in a previous run
+2026-06-26 15:03:35,770 - INFO - SKIPPED  row 9 | 'american samoa' [nl] — already completed in a previous run
+2026-06-26 15:03:35,770 - INFO - SKIPPED  row 10 | 'vatican city' [pt-br] — already completed in a previous run
+2026-06-26 15:03:35,772 - INFO - SKIPPED  row 11 | 'suriname' [my] — already completed in a previous run
+2026-06-26 15:03:35,773 - INFO - 
+=======================================================
+2026-06-26 15:03:35,774 - INFO - Row 12/310 | belize [ms]
+2026-06-26 15:03:35,775 - INFO - =======================================================
+2026-06-26 15:03:35,776 - INFO - Row 11: searching for 'belize' [ms]
+2026-06-26 15:03:59,250 - INFO - Row 11: saved successfully
+2026-06-26 15:03:59,256 - INFO - SUCCESS  row 12 | 'belize'
+2026-06-26 15:04:00,258 - INFO - SKIPPED  row 13 | 'guadeloupe' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:00,260 - INFO - SKIPPED  row 14 | 'wallis and futuna' [nl] — already completed in a previous run
+2026-06-26 15:04:00,261 - INFO - SKIPPED  row 15 | 'palestine state of' [it] — already completed in a previous run
+2026-06-26 15:04:00,262 - INFO - SKIPPED  row 16 | 'guernsey' [nl] — already completed in a previous run
+2026-06-26 15:04:00,263 - INFO - SKIPPED  row 17 | 'zimbabwe' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:00,264 - INFO - SKIPPED  row 18 | 'gabon' [ar] — already completed in a previous run
+2026-06-26 15:04:00,265 - INFO - SKIPPED  row 19 | 'the democratic people s republic of korea' [nl] — already completed in a previous run
+2026-06-26 15:04:00,267 - INFO - SKIPPED  row 20 | 'sierra leone' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:00,268 - INFO - SKIPPED  row 21 | 'cocos keeling islands' [it] — already completed in a previous run
+2026-06-26 15:04:00,269 - INFO - SKIPPED  row 22 | 'norfolk island' [nl] — already completed in a previous run
+2026-06-26 15:04:00,270 - INFO - SKIPPED  row 23 | 'macao' [es-es] — already completed in a previous run
+2026-06-26 15:04:00,271 - INFO - 
+=======================================================
+2026-06-26 15:04:00,271 - INFO - Row 24/310 | barbados [fr]
+2026-06-26 15:04:00,273 - INFO - =======================================================
+2026-06-26 15:04:00,274 - INFO - Row 23: searching for 'barbados' [fr]
+2026-06-26 15:04:23,635 - INFO - Row 23: saved successfully
+2026-06-26 15:04:23,642 - INFO - SUCCESS  row 24 | 'barbados'
+2026-06-26 15:04:24,643 - INFO - SKIPPED  row 25 | 'seoul' [my] — already completed in a previous run
+2026-06-26 15:04:24,644 - INFO - SKIPPED  row 26 | 'brunei darussalam' [de] — already completed in a previous run
+2026-06-26 15:04:24,645 - INFO - SKIPPED  row 27 | 'palau' [it] — already completed in a previous run
+2026-06-26 15:04:24,646 - INFO - SKIPPED  row 28 | 'the republic of korea' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:24,648 - INFO - SKIPPED  row 29 | 'yemen' [ms] — already completed in a previous run
+2026-06-26 15:04:24,649 - INFO - SKIPPED  row 30 | 'kazakhstan' [fr] — already completed in a previous run
+2026-06-26 15:04:24,650 - INFO - SKIPPED  row 31 | 'brazil' [it] — already completed in a previous run
+2026-06-26 15:04:24,651 - INFO - SKIPPED  row 32 | 'nanjing' [my] — already completed in a previous run
+2026-06-26 15:04:24,652 - INFO - SKIPPED  row 33 | 'virgin islands british' [de] — already completed in a previous run
+2026-06-26 15:04:24,653 - INFO - SKIPPED  row 34 | 'anguilla' [de] — already completed in a previous run
+2026-06-26 15:04:24,654 - INFO - SKIPPED  row 35 | 'orlando' [it] — already completed in a previous run
+2026-06-26 15:04:24,656 - INFO - SKIPPED  row 36 | 'latvia' [de] — already completed in a previous run
+2026-06-26 15:04:24,657 - INFO - SKIPPED  row 37 | 'tonga' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:24,658 - INFO - SKIPPED  row 38 | 'palau' [pt-br] — already completed in a previous run
+2026-06-26 15:04:24,659 - INFO - SKIPPED  row 39 | 'benin' [es-es] — already completed in a previous run
+2026-06-26 15:04:24,659 - INFO - SKIPPED  row 40 | 'cabo verde f' [pt-pt] — already completed in a previous run
+2026-06-26 15:04:24,660 - INFO - 
+=======================================================
+2026-06-26 15:04:24,662 - INFO - Row 41/310 | puerto rico [my]
+2026-06-26 15:04:24,663 - INFO - =======================================================
+2026-06-26 15:04:24,664 - INFO - Row 40: searching for 'puerto rico' [my]
+2026-06-26 15:04:48,036 - INFO - Row 40: saved successfully
+2026-06-26 15:04:48,044 - INFO - SUCCESS  row 41 | 'puerto rico'
+2026-06-26 15:04:49,046 - INFO - SKIPPED  row 42 | 'equatorial guinea' [ms] — already completed in a previous run
+2026-06-26 15:04:49,051 - INFO - SKIPPED  row 43 | 'marshall islands' [it] — already completed in a previous run
+2026-06-26 15:04:49,052 - INFO - SKIPPED  row 44 | 'bosnia and herzegovina' [it] — already completed in a previous run
+2026-06-26 15:04:49,057 - INFO - SKIPPED  row 45 | 'dominica' [it] — already completed in a previous run
+2026-06-26 15:04:49,059 - INFO - SKIPPED  row 46 | 'eritrea' [es-es] — already completed in a previous run
+2026-06-26 15:04:49,060 - INFO - SKIPPED  row 47 | 'american samoa' [ar] — already completed in a previous run
+2026-06-26 15:04:49,061 - INFO - SKIPPED  row 48 | 'macau' [ar] — already completed in a previous run
+2026-06-26 15:04:49,062 - INFO - SKIPPED  row 49 | 'sudan' [ms] — already completed in a previous run
+2026-06-26 15:04:49,064 - INFO - SKIPPED  row 50 | 'kyrgyzstan' [en] — already completed in a previous run
+2026-06-26 15:04:49,065 - INFO - SKIPPED  row 51 | 'kiribati' [it] — already completed in a previous run
+2026-06-26 15:04:49,066 - INFO - 
+=======================================================
+2026-06-26 15:04:49,067 - INFO - Row 52/310 | gibraltar [ar]
+2026-06-26 15:04:49,068 - INFO - =======================================================
+2026-06-26 15:04:49,068 - INFO - Row 51: searching for 'gibraltar' [ar]
+2026-06-26 15:05:12,305 - INFO - Row 51: saved successfully
+2026-06-26 15:05:12,312 - INFO - SUCCESS  row 52 | 'gibraltar'
+2026-06-26 15:05:12,313 - INFO - Progress: 5/310 | Failed: 0 | Skipped: 47 | ETA: 143.0 min
+2026-06-26 15:05:13,315 - INFO - SKIPPED  row 53 | 'jersey' [pt-pt] — already completed in a previous run
+2026-06-26 15:05:13,316 - INFO - SKIPPED  row 54 | 'palau' [es-es] — already completed in a previous run
+2026-06-26 15:05:13,317 - INFO - SKIPPED  row 55 | 'lao people s democratic republic' [es-es] — already completed in a previous run
+2026-06-26 15:05:13,318 - INFO - SKIPPED  row 56 | 'togo' [fr] — already completed in a previous run
+2026-06-26 15:05:13,322 - INFO - SKIPPED  row 57 | 'northern mariana islands' [ar] — already completed in a previous run
+2026-06-26 15:05:13,323 - INFO - SKIPPED  row 58 | 'chile' [es-es] — already completed in a previous run
+2026-06-26 15:05:13,324 - INFO - SKIPPED  row 59 | 'c te d ivoire' [en] — already completed in a previous run
+2026-06-26 15:05:13,324 - INFO - 
+=======================================================
+2026-06-26 15:05:13,325 - INFO - Row 60/310 | central african republic [en]
+2026-06-26 15:05:13,325 - INFO - =======================================================
+2026-06-26 15:05:13,325 - INFO - Row 59: searching for 'central african republic' [en]
+2026-06-26 15:05:36,576 - INFO - Row 59: saved successfully
+2026-06-26 15:05:36,581 - INFO - SUCCESS  row 60 | 'central african republic'
+2026-06-26 15:05:37,583 - INFO - SKIPPED  row 61 | 'wallis and futuna' [ms] — already completed in a previous run
+2026-06-26 15:05:37,585 - INFO - 
+=======================================================
+2026-06-26 15:05:37,585 - INFO - Row 62/310 | latvia [fr]
+2026-06-26 15:05:37,586 - INFO - =======================================================
+2026-06-26 15:05:37,586 - INFO - Row 61: searching for 'latvia' [fr]
+2026-06-26 15:06:00,729 - INFO - Row 61: saved successfully
+2026-06-26 15:06:00,737 - INFO - SUCCESS  row 62 | 'latvia'
+2026-06-26 15:06:01,739 - INFO - SKIPPED  row 63 | 'senegal' [nl] — already completed in a previous run
+2026-06-26 15:06:01,740 - INFO - 
+=======================================================
+2026-06-26 15:06:01,740 - INFO - Row 64/310 | fiji [en]
+2026-06-26 15:06:01,740 - INFO - =======================================================
+2026-06-26 15:06:01,741 - INFO - Row 63: searching for 'fiji' [en]
+2026-06-26 15:06:31,097 - INFO - Row 63: saved successfully
+2026-06-26 15:06:31,104 - INFO - SUCCESS  row 64 | 'fiji'
+2026-06-26 15:06:32,106 - INFO - SKIPPED  row 65 | 'cameroon' [de] — already completed in a previous run
+2026-06-26 15:06:32,109 - INFO - SKIPPED  row 66 | 'kyrgyzstan' [nl] — already completed in a previous run
+2026-06-26 15:06:32,112 - INFO - SKIPPED  row 67 | 'ecuador' [it] — already completed in a previous run
+2026-06-26 15:06:32,113 - INFO - SKIPPED  row 68 | 'zimbabwe' [my] — already completed in a previous run
+2026-06-26 15:06:32,114 - INFO - SKIPPED  row 69 | 'guadeloupe' [fr] — already completed in a previous run
+2026-06-26 15:06:32,115 - INFO - SKIPPED  row 70 | 'liechtenstein' [es-es] — already completed in a previous run
+2026-06-26 15:06:32,116 - INFO - SKIPPED  row 71 | 'martinique' [ms] — already completed in a previous run
+2026-06-26 15:06:32,117 - INFO - SKIPPED  row 72 | 'chennai' [ar] — already completed in a previous run
+2026-06-26 15:06:32,118 - INFO - SKIPPED  row 73 | 'bangladesh' [my] — already completed in a previous run
+2026-06-26 15:06:32,120 - INFO - SKIPPED  row 74 | 'kiribati' [en] — already completed in a previous run
+2026-06-26 15:06:32,121 - INFO - SKIPPED  row 75 | 'uzbekistan' [es-es] — already completed in a previous run
+2026-06-26 15:06:32,122 - INFO - SKIPPED  row 76 | 'saint lucia' [es-es] — already completed in a previous run
+2026-06-26 15:06:32,123 - INFO - SKIPPED  row 77 | 'mongolia' [fr] — already completed in a previous run
+2026-06-26 15:06:32,125 - INFO - SKIPPED  row 78 | 'haiti' [ms] — already completed in a previous run
+2026-06-26 15:06:32,127 - INFO - SKIPPED  row 79 | 'the united republic of tanzania' [pt-br] — already completed in a previous run
+2026-06-26 15:06:32,129 - INFO - SKIPPED  row 80 | 'puerto rico' [ms] — already completed in a previous run
+2026-06-26 15:06:32,130 - INFO - SKIPPED  row 81 | 'mozambique' [pt-br] — already completed in a previous run
+2026-06-26 15:06:32,130 - INFO - SKIPPED  row 82 | 'south georgia and the south sandwich islands' [de] — already completed in a previous run
+2026-06-26 15:06:32,132 - INFO - SKIPPED  row 83 | 'papua new guinea' [my] — already completed in a previous run
+2026-06-26 15:06:32,133 - INFO - SKIPPED  row 84 | 'pitcairn' [es-es] — already completed in a previous run
+2026-06-26 15:06:32,134 - INFO - SKIPPED  row 85 | 'andorra' [fr] — already completed in a previous run
+2026-06-26 15:06:32,135 - INFO - SKIPPED  row 86 | 'guinea bissau' [ar] — already completed in a previous run
+2026-06-26 15:06:32,136 - INFO - SKIPPED  row 87 | 'mayotte' [fr] — already completed in a previous run
+2026-06-26 15:06:32,137 - INFO - SKIPPED  row 88 | 'grenada' [fr] — already completed in a previous run
+2026-06-26 15:06:32,137 - INFO - SKIPPED  row 89 | 'grenada' [es-es] — already completed in a previous run
+2026-06-26 15:06:32,138 - INFO - SKIPPED  row 90 | 'guatemala' [de] — already completed in a previous run
+2026-06-26 15:06:32,139 - INFO - SKIPPED  row 91 | 'saint pierre and miquelon' [ar] — already completed in a previous run
+2026-06-26 15:06:32,140 - INFO - 
+=======================================================
+2026-06-26 15:06:32,141 - INFO - Row 92/310 | mali [pt-br]
+2026-06-26 15:06:32,141 - INFO - =======================================================
+2026-06-26 15:06:32,142 - INFO - Row 91: searching for 'mali' [pt-br]
+2026-06-26 15:06:56,060 - INFO - Row 91: saved successfully
+2026-06-26 15:06:56,066 - INFO - SUCCESS  row 92 | 'mali'
+2026-06-26 15:06:57,068 - INFO - SKIPPED  row 93 | 'the democratic republic of the congo' [ms] — already completed in a previous run
+2026-06-26 15:06:57,070 - INFO - SKIPPED  row 94 | 'panama' [fr] — already completed in a previous run
+2026-06-26 15:06:57,071 - INFO - SKIPPED  row 95 | 'western sahara' [ms] — already completed in a previous run
+2026-06-26 15:06:57,073 - INFO - SKIPPED  row 96 | 'kiribati' [my] — already completed in a previous run
+2026-06-26 15:06:57,074 - INFO - SKIPPED  row 97 | 'guam' [de] — already completed in a previous run
+2026-06-26 15:06:57,075 - INFO - SKIPPED  row 98 | 'syrian arab republic' [it] — already completed in a previous run
+2026-06-26 15:06:57,078 - INFO - SKIPPED  row 99 | 'eswatini' [pt-pt] — already completed in a previous run
+2026-06-26 15:06:57,079 - INFO - SKIPPED  row 100 | 'land islands' [ms] — already completed in a previous run
+2026-06-26 15:06:57,080 - INFO - SKIPPED  row 101 | 'wallis and futuna' [my] — already completed in a previous run
+2026-06-26 15:06:57,081 - INFO - SKIPPED  row 102 | 'azerbaijan' [pt-br] — already completed in a previous run
+2026-06-26 15:06:57,082 - INFO - SKIPPED  row 103 | 'india' [my] — already completed in a previous run
+2026-06-26 15:06:57,085 - INFO - 
+=======================================================
+2026-06-26 15:06:57,085 - INFO - Row 104/310 | seychelles [pt-pt]
+2026-06-26 15:06:57,086 - INFO - =======================================================
+2026-06-26 15:06:57,087 - INFO - Row 103: searching for 'seychelles' [pt-pt]
+2026-06-26 15:07:20,360 - INFO - Row 103: saved successfully
+2026-06-26 15:07:20,366 - INFO - SUCCESS  row 104 | 'seychelles'
+2026-06-26 15:07:20,368 - INFO - Progress: 10/310 | Failed: 0 | Skipped: 94 | ETA: 134.3 min
+2026-06-26 15:07:21,369 - INFO - SKIPPED  row 105 | 'bermuda' [de] — already completed in a previous run
+2026-06-26 15:07:21,370 - INFO - SKIPPED  row 106 | 'bosnia and herzegovina' [ms] — already completed in a previous run
+2026-06-26 15:07:21,371 - INFO - SKIPPED  row 107 | 'heard island and mcdonald islands' [ar] — already completed in a previous run
+2026-06-26 15:07:21,372 - INFO - SKIPPED  row 108 | 'tokelau' [en] — already completed in a previous run
+2026-06-26 15:07:21,373 - INFO - SKIPPED  row 109 | 'tajikistan' [es-es] — already completed in a previous run
+2026-06-26 15:07:21,374 - INFO - SKIPPED  row 110 | 'angola' [my] — already completed in a previous run
+2026-06-26 15:07:21,376 - INFO - SKIPPED  row 111 | 'c te d ivoire' [ar] — already completed in a previous run
+2026-06-26 15:07:21,377 - INFO - SKIPPED  row 112 | 'antigua and barbuda' [nl] — already completed in a previous run
+2026-06-26 15:07:21,378 - INFO - SKIPPED  row 113 | 'south georgia and the south sandwich islands' [ar] — already completed in a previous run
+2026-06-26 15:07:21,379 - INFO - 
+=======================================================
+2026-06-26 15:07:21,379 - INFO - Row 114/310 | malta [ms]
+2026-06-26 15:07:21,380 - INFO - =======================================================
+2026-06-26 15:07:21,381 - INFO - Row 113: searching for 'malta' [ms]
+2026-06-26 15:07:44,582 - INFO - Row 113: saved successfully
+2026-06-26 15:07:44,587 - INFO - SUCCESS  row 114 | 'malta'
+2026-06-26 15:07:45,590 - INFO - SKIPPED  row 115 | 'luanda' [ar] — already completed in a previous run
+2026-06-26 15:07:45,591 - INFO - SKIPPED  row 116 | 'kazakhstan' [pt-br] — already completed in a previous run
+2026-06-26 15:07:45,592 - INFO - SKIPPED  row 117 | 'niue' [fr] — already completed in a previous run
+2026-06-26 15:07:45,593 - INFO - SKIPPED  row 118 | 'heard island and mcdonald islands' [my] — already completed in a previous run
+2026-06-26 15:07:45,594 - INFO - SKIPPED  row 119 | 'niger' [de] — already completed in a previous run
+2026-06-26 15:07:45,596 - INFO - SKIPPED  row 120 | 'martinique' [pt-br] — already completed in a previous run
+2026-06-26 15:07:45,597 - INFO - SKIPPED  row 121 | 'senegal' [my] — already completed in a previous run
+2026-06-26 15:07:45,598 - INFO - SKIPPED  row 122 | 'bahrain' [de] — already completed in a previous run
+2026-06-26 15:07:45,599 - INFO - SKIPPED  row 123 | 'norfolk island' [pt-br] — already completed in a previous run
+2026-06-26 15:07:45,600 - INFO - SKIPPED  row 124 | 'el salvador' [ar] — already completed in a previous run
+2026-06-26 15:07:45,600 - INFO - SKIPPED  row 125 | 'panama' [my] — already completed in a previous run
+2026-06-26 15:07:45,601 - INFO - SKIPPED  row 126 | 'myanmar' [my] — already completed in a previous run
+2026-06-26 15:07:45,601 - INFO - 
+=======================================================
+2026-06-26 15:07:45,602 - INFO - Row 127/310 | guinea bissau [fr]
+2026-06-26 15:07:45,604 - INFO - =======================================================
+2026-06-26 15:07:45,604 - INFO - Row 126: searching for 'guinea bissau' [fr]
+2026-06-26 15:08:11,780 - ERROR - FAILED   row 127 | 'guinea bissau' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:08:12,787 - INFO - SKIPPED  row 128 | 'slovakia' [pt-br] — already completed in a previous run
+2026-06-26 15:08:12,787 - INFO - SKIPPED  row 129 | 'estonia' [nl] — already completed in a previous run
+2026-06-26 15:08:12,788 - INFO - SKIPPED  row 130 | 'pitcairn' [fr] — already completed in a previous run
+2026-06-26 15:08:12,789 - INFO - SKIPPED  row 131 | 'nigeria' [fr] — already completed in a previous run
+2026-06-26 15:08:12,792 - INFO - SKIPPED  row 132 | 'kuwait' [fr] — already completed in a previous run
+2026-06-26 15:08:12,793 - INFO - SKIPPED  row 133 | 'santorini' [it] — already completed in a previous run
+2026-06-26 15:08:12,793 - INFO - SKIPPED  row 134 | 'anguilla' [pt-br] — already completed in a previous run
+2026-06-26 15:08:12,794 - INFO - SKIPPED  row 135 | 'kuwait' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:12,794 - INFO - SKIPPED  row 136 | 'burundi' [my] — already completed in a previous run
+2026-06-26 15:08:12,794 - INFO - SKIPPED  row 137 | 'oman' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:12,795 - INFO - SKIPPED  row 138 | 'atlanta' [fr] — already completed in a previous run
+2026-06-26 15:08:12,795 - INFO - SKIPPED  row 139 | 'bahrain' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:12,795 - INFO - SKIPPED  row 140 | 'monaco' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:12,796 - INFO - SKIPPED  row 141 | 'comoros' [it] — already completed in a previous run
+2026-06-26 15:08:12,796 - INFO - SKIPPED  row 142 | 'paraguay' [es-es] — already completed in a previous run
+2026-06-26 15:08:12,797 - INFO - SKIPPED  row 143 | 'belarus' [en] — already completed in a previous run
+2026-06-26 15:08:12,800 - INFO - SKIPPED  row 144 | 'los angeles' [ar] — already completed in a previous run
+2026-06-26 15:08:12,802 - INFO - SKIPPED  row 145 | 'tajikistan' [de] — already completed in a previous run
+2026-06-26 15:08:12,806 - INFO - SKIPPED  row 146 | 'french southern territories' [nl] — already completed in a previous run
+2026-06-26 15:08:12,808 - INFO - 
+=======================================================
+2026-06-26 15:08:12,809 - INFO - Row 147/310 | lesotho [pt-br]
+2026-06-26 15:08:12,809 - INFO - =======================================================
+2026-06-26 15:08:12,810 - INFO - Row 146: searching for 'lesotho' [pt-br]
+2026-06-26 15:08:36,013 - INFO - Row 146: saved successfully
+2026-06-26 15:08:36,019 - INFO - SUCCESS  row 147 | 'lesotho'
+2026-06-26 15:08:37,021 - INFO - SKIPPED  row 148 | 'tuvalu' [ms] — already completed in a previous run
+2026-06-26 15:08:37,023 - INFO - SKIPPED  row 149 | 'uzbekistan' [my] — already completed in a previous run
+2026-06-26 15:08:37,027 - INFO - SKIPPED  row 150 | 'mozambique' [ms] — already completed in a previous run
+2026-06-26 15:08:37,030 - INFO - SKIPPED  row 151 | 'haiti' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:37,033 - INFO - SKIPPED  row 152 | 'saint kitts and nevis' [pt-br] — already completed in a previous run
+2026-06-26 15:08:37,034 - INFO - SKIPPED  row 153 | 'ghana' [nl] — already completed in a previous run
+2026-06-26 15:08:37,035 - INFO - SKIPPED  row 154 | 'sudan' [it] — already completed in a previous run
+2026-06-26 15:08:37,035 - INFO - SKIPPED  row 155 | 'azerbaijan' [nl] — already completed in a previous run
+2026-06-26 15:08:37,036 - INFO - SKIPPED  row 156 | 'malawi' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:37,037 - INFO - SKIPPED  row 157 | 'kiribati' [pt-br] — already completed in a previous run
+2026-06-26 15:08:37,038 - INFO - SKIPPED  row 158 | 'tunisia' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:37,039 - INFO - SKIPPED  row 159 | 'land islands' [my] — already completed in a previous run
+2026-06-26 15:08:37,040 - INFO - SKIPPED  row 160 | 'botswana' [pt-pt] — already completed in a previous run
+2026-06-26 15:08:37,042 - INFO - SKIPPED  row 161 | 'honduras' [de] — already completed in a previous run
+2026-06-26 15:08:37,043 - INFO - SKIPPED  row 162 | 'south georgia and the south sandwich islands' [pt-br] — already completed in a previous run
+2026-06-26 15:08:37,043 - INFO - 
+=======================================================
+2026-06-26 15:08:37,044 - INFO - Row 163/310 | mayotte [en]
+2026-06-26 15:08:37,045 - INFO - =======================================================
+2026-06-26 15:08:37,045 - INFO - Row 162: searching for 'mayotte' [en]
+2026-06-26 15:09:00,330 - INFO - Row 162: saved successfully
+2026-06-26 15:09:00,334 - INFO - SUCCESS  row 163 | 'mayotte'
+2026-06-26 15:09:01,335 - INFO - SKIPPED  row 164 | 'dar es salaam' [my] — already completed in a previous run
+2026-06-26 15:09:01,336 - INFO - SKIPPED  row 165 | 'honduras' [my] — already completed in a previous run
+2026-06-26 15:09:01,338 - INFO - SKIPPED  row 166 | 'libya' [en] — already completed in a previous run
+2026-06-26 15:09:01,341 - INFO - SKIPPED  row 167 | 'ukraine' [fr] — already completed in a previous run
+2026-06-26 15:09:01,344 - INFO - SKIPPED  row 168 | 'kolkata' [my] — already completed in a previous run
+2026-06-26 15:09:01,345 - INFO - SKIPPED  row 169 | 'svalbard jan mayen' [my] — already completed in a previous run
+2026-06-26 15:09:01,348 - INFO - SKIPPED  row 170 | 'burkina faso' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,350 - INFO - SKIPPED  row 171 | 'angola' [it] — already completed in a previous run
+2026-06-26 15:09:01,350 - INFO - SKIPPED  row 172 | 'tokelau' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,352 - INFO - SKIPPED  row 173 | 'liechtenstein' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,354 - INFO - SKIPPED  row 174 | 'marshall islands' [en] — already completed in a previous run
+2026-06-26 15:09:01,355 - INFO - SKIPPED  row 175 | 'greenland' [de] — already completed in a previous run
+2026-06-26 15:09:01,356 - INFO - SKIPPED  row 176 | 'belize' [nl] — already completed in a previous run
+2026-06-26 15:09:01,358 - INFO - SKIPPED  row 177 | 'japan' [ar] — already completed in a previous run
+2026-06-26 15:09:01,359 - INFO - SKIPPED  row 178 | 'brunei darussalam' [nl] — already completed in a previous run
+2026-06-26 15:09:01,360 - INFO - SKIPPED  row 179 | 'tonga' [fr] — already completed in a previous run
+2026-06-26 15:09:01,362 - INFO - SKIPPED  row 180 | 'the democratic people s republic of korea' [fr] — already completed in a previous run
+2026-06-26 15:09:01,363 - INFO - SKIPPED  row 181 | 'palestine state of' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,363 - INFO - SKIPPED  row 182 | 'guinea' [it] — already completed in a previous run
+2026-06-26 15:09:01,364 - INFO - SKIPPED  row 183 | 'svalbard jan mayen' [de] — already completed in a previous run
+2026-06-26 15:09:01,365 - INFO - SKIPPED  row 184 | 'dominica' [fr] — already completed in a previous run
+2026-06-26 15:09:01,366 - INFO - SKIPPED  row 185 | 'lao people s democratic republic' [it] — already completed in a previous run
+2026-06-26 15:09:01,367 - INFO - SKIPPED  row 186 | 'palestine state of' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,368 - INFO - SKIPPED  row 187 | 'the democratic people s republic of korea' [de] — already completed in a previous run
+2026-06-26 15:09:01,369 - INFO - SKIPPED  row 188 | 'mali' [my] — already completed in a previous run
+2026-06-26 15:09:01,369 - INFO - SKIPPED  row 189 | 'c te d ivoire' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,370 - INFO - SKIPPED  row 190 | 'land islands' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,371 - INFO - SKIPPED  row 191 | 'cabo verde f' [ar] — already completed in a previous run
+2026-06-26 15:09:01,371 - INFO - SKIPPED  row 192 | 'saint helena ascension island tristan da cunha' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,372 - INFO - SKIPPED  row 193 | 'cocos keeling islands' [my] — already completed in a previous run
+2026-06-26 15:09:01,373 - INFO - SKIPPED  row 194 | 'guinea' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,374 - INFO - SKIPPED  row 195 | 'the democratic people s republic of korea' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,375 - INFO - SKIPPED  row 196 | 'cocos keeling islands' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,375 - INFO - SKIPPED  row 197 | 'guinea bissau' [de] — already completed in a previous run
+2026-06-26 15:09:01,376 - INFO - SKIPPED  row 198 | 'niger' [ar] — already completed in a previous run
+2026-06-26 15:09:01,376 - INFO - SKIPPED  row 199 | 'niger' [nl] — already completed in a previous run
+2026-06-26 15:09:01,377 - INFO - SKIPPED  row 200 | 'oman' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,378 - INFO - SKIPPED  row 201 | 'timor leste' [ms] — already completed in a previous run
+2026-06-26 15:09:01,378 - INFO - SKIPPED  row 202 | 'land islands' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,379 - INFO - SKIPPED  row 203 | 'cocos keeling islands' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,380 - INFO - SKIPPED  row 204 | 'timor leste' [fr] — already completed in a previous run
+2026-06-26 15:09:01,381 - INFO - SKIPPED  row 205 | 'virgin islands british' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,382 - INFO - SKIPPED  row 206 | 'virgin islands british' [en] — already completed in a previous run
+2026-06-26 15:09:01,383 - INFO - SKIPPED  row 207 | 'niger' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,384 - INFO - SKIPPED  row 208 | 'saint helena ascension island tristan da cunha' [it] — already completed in a previous run
+2026-06-26 15:09:01,384 - INFO - SKIPPED  row 209 | 'palestine state of' [en] — already completed in a previous run
+2026-06-26 15:09:01,385 - INFO - SKIPPED  row 210 | 't rkiye' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,385 - INFO - SKIPPED  row 211 | 'dominica' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,386 - INFO - SKIPPED  row 212 | 'palestine state of' [ms] — already completed in a previous run
+2026-06-26 15:09:01,388 - INFO - SKIPPED  row 213 | 'mali' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,389 - INFO - SKIPPED  row 214 | 'oman' [de] — already completed in a previous run
+2026-06-26 15:09:01,390 - INFO - SKIPPED  row 215 | 'the democratic people s republic of korea' [it] — already completed in a previous run
+2026-06-26 15:09:01,390 - INFO - SKIPPED  row 216 | 'saint helena ascension island tristan da cunha' [ms] — already completed in a previous run
+2026-06-26 15:09:01,391 - INFO - SKIPPED  row 217 | 'guinea' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,392 - INFO - SKIPPED  row 218 | 'timor leste' [my] — already completed in a previous run
+2026-06-26 15:09:01,392 - INFO - SKIPPED  row 219 | 'niger' [it] — already completed in a previous run
+2026-06-26 15:09:01,392 - INFO - SKIPPED  row 220 | 'dominica' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,393 - INFO - SKIPPED  row 221 | 'svalbard jan mayen' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,394 - INFO - SKIPPED  row 222 | 'timor leste' [pt-br] — already completed in a previous run
+2026-06-26 15:09:01,395 - INFO - SKIPPED  row 223 | 'r union' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:01,396 - INFO - SKIPPED  row 224 | 'dominica' [en] — already completed in a previous run
+2026-06-26 15:09:01,397 - INFO - SKIPPED  row 225 | 'virgin islands british' [fr] — already completed in a previous run
+2026-06-26 15:09:01,397 - INFO - SKIPPED  row 226 | 'timor leste' [it] — already completed in a previous run
+2026-06-26 15:09:01,398 - INFO - SKIPPED  row 227 | 'cabo verde f' [ms] — already completed in a previous run
+2026-06-26 15:09:01,398 - INFO - SKIPPED  row 228 | 'guinea bissau' [ms] — already completed in a previous run
+2026-06-26 15:09:01,399 - INFO - SKIPPED  row 229 | 'cocos keeling islands' [es-es] — already completed in a previous run
+2026-06-26 15:09:01,399 - INFO - SKIPPED  row 230 | 'saint helena ascension island tristan da cunha' [ar] — already completed in a previous run
+2026-06-26 15:09:01,399 - INFO - SKIPPED  row 231 | 's o paulo' [my] — already completed in a previous run
+2026-06-26 15:09:01,400 - INFO - 
+=======================================================
+2026-06-26 15:09:01,400 - INFO - Row 232/310 | cabo verde f [pt-br]
+2026-06-26 15:09:01,401 - INFO - =======================================================
+2026-06-26 15:09:01,402 - INFO - Row 231: searching for 'cabo verde f' [pt-br]
+2026-06-26 15:09:27,498 - ERROR - FAILED   row 232 | 'cabo verde f' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:09:27,503 - INFO - Progress: 13/310 | Failed: 2 | Skipped: 217 | ETA: 150.7 min
+2026-06-26 15:09:28,505 - INFO - SKIPPED  row 233 | 'lao people s democratic republic' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:28,507 - INFO - SKIPPED  row 234 | 't rkiye' [ms] — already completed in a previous run
+2026-06-26 15:09:28,510 - INFO - SKIPPED  row 235 | 'timor leste' [nl] — already completed in a previous run
+2026-06-26 15:09:28,513 - INFO - SKIPPED  row 236 | 'lao people s democratic republic' [ar] — already completed in a previous run
+2026-06-26 15:09:28,514 - INFO - SKIPPED  row 237 | 'saint helena ascension island tristan da cunha' [de] — already completed in a previous run
+2026-06-26 15:09:28,515 - INFO - SKIPPED  row 238 | 'r union' [ms] — already completed in a previous run
+2026-06-26 15:09:28,516 - INFO - SKIPPED  row 239 | 'timor leste' [es-es] — already completed in a previous run
+2026-06-26 15:09:28,517 - INFO - SKIPPED  row 240 | 't rkiye' [es-es] — already completed in a previous run
+2026-06-26 15:09:28,518 - INFO - 
+=======================================================
+2026-06-26 15:09:28,518 - INFO - Row 241/310 | guinea bissau [it]
+2026-06-26 15:09:28,519 - INFO - =======================================================
+2026-06-26 15:09:28,519 - INFO - Row 240: searching for 'guinea bissau' [it]
+2026-06-26 15:09:55,096 - ERROR - FAILED   row 241 | 'guinea bissau' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:09:56,103 - INFO - SKIPPED  row 242 | 'mali' [fr] — already completed in a previous run
+2026-06-26 15:09:56,104 - INFO - SKIPPED  row 243 | 'land islands' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:56,105 - INFO - SKIPPED  row 244 | 'r union' [ar] — already completed in a previous run
+2026-06-26 15:09:56,106 - INFO - SKIPPED  row 245 | 'virgin islands british' [my] — already completed in a previous run
+2026-06-26 15:09:56,107 - INFO - SKIPPED  row 246 | 'svalbard jan mayen' [pt-pt] — already completed in a previous run
+2026-06-26 15:09:56,107 - INFO - SKIPPED  row 247 | 'svalbard jan mayen' [ms] — already completed in a previous run
+2026-06-26 15:09:56,108 - INFO - SKIPPED  row 248 | 'the democratic people s republic of korea' [en] — already completed in a previous run
+2026-06-26 15:09:56,109 - INFO - SKIPPED  row 249 | 'palestine state of' [my] — already completed in a previous run
+2026-06-26 15:09:56,110 - INFO - SKIPPED  row 250 | 'c te d ivoire' [pt-br] — already completed in a previous run
+2026-06-26 15:09:56,112 - INFO - SKIPPED  row 251 | 'cabo verde f' [it] — already completed in a previous run
+2026-06-26 15:09:56,113 - INFO - SKIPPED  row 252 | 'c te d ivoire' [es-es] — already completed in a previous run
+2026-06-26 15:09:56,114 - INFO - SKIPPED  row 253 | 'timor leste' [ar] — already completed in a previous run
+2026-06-26 15:09:56,115 - INFO - 
+=======================================================
+2026-06-26 15:09:56,116 - INFO - Row 254/310 | oman [it]
+2026-06-26 15:09:56,117 - INFO - =======================================================
+2026-06-26 15:09:56,117 - INFO - Row 253: searching for 'oman' [it]
+2026-06-26 15:10:18,821 - INFO - Row 253: saved successfully
+2026-06-26 15:10:18,828 - INFO - SUCCESS  row 254 | 'oman'
+2026-06-26 15:10:19,829 - INFO - SKIPPED  row 255 | 'dominica' [pt-pt] — already completed in a previous run
+2026-06-26 15:10:19,831 - INFO - SKIPPED  row 256 | 'lao people s democratic republic' [ms] — already completed in a previous run
+2026-06-26 15:10:19,832 - INFO - SKIPPED  row 257 | 'cabo verde f' [my] — already completed in a previous run
+2026-06-26 15:10:19,834 - INFO - SKIPPED  row 258 | 'bahamas the' [de] — already completed in a previous run
+2026-06-26 15:10:19,835 - INFO - SKIPPED  row 259 | 'mali' [ar] — already completed in a previous run
+2026-06-26 15:10:19,836 - INFO - 
+=======================================================
+2026-06-26 15:10:19,836 - INFO - Row 260/310 | t rkiye [de]
+2026-06-26 15:10:19,838 - INFO - =======================================================
+2026-06-26 15:10:19,839 - INFO - Row 259: searching for 't rkiye' [de]
+2026-06-26 15:10:46,020 - ERROR - FAILED   row 260 | 't rkiye' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:10:47,027 - INFO - SKIPPED  row 261 | 'c te d ivoire' [fr] — already completed in a previous run
+2026-06-26 15:10:47,027 - INFO - SKIPPED  row 262 | 'niger' [es-es] — already completed in a previous run
+2026-06-26 15:10:47,028 - INFO - SKIPPED  row 263 | 'oman' [fr] — already completed in a previous run
+2026-06-26 15:10:47,029 - INFO - SKIPPED  row 264 | 'land islands' [fr] — already completed in a previous run
+2026-06-26 15:10:47,030 - INFO - SKIPPED  row 265 | 'lao people s democratic republic' [nl] — already completed in a previous run
+2026-06-26 15:10:47,031 - INFO - SKIPPED  row 266 | 'bahamas the' [my] — already completed in a previous run
+2026-06-26 15:10:47,032 - INFO - SKIPPED  row 267 | 'cocos keeling islands' [en] — already completed in a previous run
+2026-06-26 15:10:47,032 - INFO - SKIPPED  row 268 | 'ecuador' [fr] — already completed in a previous run
+2026-06-26 15:10:47,033 - INFO - 
+=======================================================
+2026-06-26 15:10:47,033 - INFO - Row 269/310 | r union [es-es]
+2026-06-26 15:10:47,033 - INFO - =======================================================
+2026-06-26 15:10:47,034 - INFO - Row 268: searching for 'r union' [es-es]
+2026-06-26 15:11:13,075 - ERROR - FAILED   row 269 | 'r union' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:11:14,081 - INFO - 
+=======================================================
+2026-06-26 15:11:14,082 - INFO - Row 270/310 | saint helena ascension island tristan da cunha [my]
+2026-06-26 15:11:14,083 - INFO - =======================================================
+2026-06-26 15:11:14,085 - INFO - Row 269: searching for 'saint helena ascension island tristan da cunha' [my]
+2026-06-26 15:11:40,250 - ERROR - FAILED   row 270 | 'saint helena ascension island tristan da cunha' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:11:40,255 - INFO - Progress: 14/310 | Failed: 6 | Skipped: 250 | ETA: 186.3 min
+2026-06-26 15:11:41,257 - INFO - SKIPPED  row 271 | 'dominica' [my] — already completed in a previous run
+2026-06-26 15:11:41,258 - INFO - SKIPPED  row 272 | 'svalbard jan mayen' [pt-br] — already completed in a previous run
+2026-06-26 15:11:41,259 - INFO - SKIPPED  row 273 | 'the democratic people s republic of korea' [ms] — already completed in a previous run
+2026-06-26 15:11:41,261 - INFO - SKIPPED  row 274 | 'cocos keeling islands' [fr] — already completed in a previous run
+2026-06-26 15:11:41,262 - INFO - SKIPPED  row 275 | 'c te d ivoire' [de] — already completed in a previous run
+2026-06-26 15:11:41,263 - INFO - SKIPPED  row 276 | 'bahamas the' [nl] — already completed in a previous run
+2026-06-26 15:11:41,263 - INFO - SKIPPED  row 277 | 'virgin islands british' [es-es] — already completed in a previous run
+2026-06-26 15:11:41,264 - INFO - SKIPPED  row 278 | 'c te d ivoire' [my] — already completed in a previous run
+2026-06-26 15:11:41,264 - INFO - SKIPPED  row 279 | 'the democratic people s republic of korea' [my] — already completed in a previous run
+2026-06-26 15:11:41,265 - INFO - SKIPPED  row 280 | 'dominica' [ms] — already completed in a previous run
+2026-06-26 15:11:41,266 - INFO - SKIPPED  row 281 | 'virgin islands british' [nl] — already completed in a previous run
+2026-06-26 15:11:41,267 - INFO - SKIPPED  row 282 | 'cocos keeling islands' [nl] — already completed in a previous run
+2026-06-26 15:11:41,268 - INFO - SKIPPED  row 283 | 'timor leste' [en] — already completed in a previous run
+2026-06-26 15:11:41,269 - INFO - SKIPPED  row 284 | 'bahamas the' [ms] — already completed in a previous run
+2026-06-26 15:11:41,270 - INFO - SKIPPED  row 285 | 'guinea bissau' [my] — already completed in a previous run
+2026-06-26 15:11:41,270 - INFO - SKIPPED  row 286 | 'virgin islands british' [pt-br] — already completed in a previous run
+2026-06-26 15:11:41,271 - INFO - SKIPPED  row 287 | 'cabo verde f' [es-es] — already completed in a previous run
+2026-06-26 15:11:41,271 - INFO - SKIPPED  row 288 | 'r union' [nl] — already completed in a previous run
+2026-06-26 15:11:41,271 - INFO - SKIPPED  row 289 | 'bahamas the' [pt-pt] — already completed in a previous run
+2026-06-26 15:11:41,272 - INFO - SKIPPED  row 290 | 't rkiye' [nl] — already completed in a previous run
+2026-06-26 15:11:41,272 - INFO - SKIPPED  row 291 | 'mali' [ms] — already completed in a previous run
+2026-06-26 15:11:41,273 - INFO - SKIPPED  row 292 | 'svalbard jan mayen' [fr] — already completed in a previous run
+2026-06-26 15:11:41,275 - INFO - SKIPPED  row 293 | 't rkiye' [en] — already completed in a previous run
+2026-06-26 15:11:41,275 - INFO - 
+=======================================================
+2026-06-26 15:11:41,276 - INFO - Row 294/310 | virgin islands british [it]
+2026-06-26 15:11:41,276 - INFO - =======================================================
+2026-06-26 15:11:41,276 - INFO - Row 293: searching for 'virgin islands british' [it]
+2026-06-26 15:12:07,369 - ERROR - FAILED   row 294 | 'virgin islands british' — First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,374 - INFO - SKIPPED  row 295 | 'palestine state of' [pt-br] — already completed in a previous run
+2026-06-26 15:12:08,374 - INFO - SKIPPED  row 296 | 'guinea' [fr] — already completed in a previous run
+2026-06-26 15:12:08,375 - INFO - SKIPPED  row 297 | 'mali' [nl] — already completed in a previous run
+2026-06-26 15:12:08,376 - INFO - SKIPPED  row 298 | 'virgin islands british' [ms] — already completed in a previous run
+2026-06-26 15:12:08,377 - INFO - SKIPPED  row 299 | 'saint helena ascension island tristan da cunha' [nl] — already completed in a previous run
+2026-06-26 15:12:08,378 - INFO - SKIPPED  row 300 | 'r union' [it] — already completed in a previous run
+2026-06-26 15:12:08,378 - INFO - SKIPPED  row 301 | 'bahamas the' [ar] — already completed in a previous run
+2026-06-26 15:12:08,379 - INFO - SKIPPED  row 302 | 'saint helena ascension island tristan da cunha' [pt-br] — already completed in a previous run
+2026-06-26 15:12:08,380 - INFO - SKIPPED  row 303 | 'saint helena ascension island tristan da cunha' [fr] — already completed in a previous run
+2026-06-26 15:12:08,380 - INFO - SKIPPED  row 304 | 'guinea bissau' [pt-br] — already completed in a previous run
+2026-06-26 15:12:08,381 - INFO - SKIPPED  row 305 | 'cabo verde f' [de] — already completed in a previous run
+2026-06-26 15:12:08,381 - INFO - SKIPPED  row 306 | 'bahamas (the)' [fr] — already completed in a previous run
+2026-06-26 15:12:08,382 - INFO - SKIPPED  row 307 | 'timor leste' [pt-pt] — already completed in a previous run
+2026-06-26 15:12:08,383 - INFO - SKIPPED  row 308 | 'gabon' [nl] — already completed in a previous run
+2026-06-26 15:12:08,383 - INFO - SKIPPED  row 309 | 'xi'an' [my] — already completed in a previous run
+2026-06-26 15:12:08,384 - INFO - SKIPPED  row 310 | 'dominica' [de] — already completed in a previous run
+2026-06-26 15:12:08,386 - INFO - 
+=======================================================
+2026-06-26 15:12:08,386 - INFO - FINAL STATS
+2026-06-26 15:12:08,387 - INFO - Progress: 14/310 | Failed: 7 | Skipped: 289 | ETA: 196.2 min
+2026-06-26 15:12:08,387 - ERROR - 
+=======================================================
+2026-06-26 15:12:08,387 - ERROR - NEEDS RESUBMISSION — 65 FAILED
+2026-06-26 15:12:08,387 - ERROR - =======================================================
+2026-06-26 15:12:08,387 - ERROR -   Row    1  |  dominica
+2026-06-26 15:12:08,387 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 15:12:08,388 - ERROR -   Row    2  |  xi'an
+2026-06-26 15:12:08,388 - ERROR -            Reason: First result row not clickable: Message: invalid selector: Unable to locate an element with the xpath expression //table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//table/tbody/tr[1]/td[2]/a[contains(translate(., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', 'abcdefghijklmnopqrstuvwxyz'), 'xi'an')]' is not a valid XPath expression.
+  (Session info: chrome=149.0.7827.197); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7a1465]
+	chromedriver!(No symbol) [0x7a34ca]
+	chromedriver!(No symbol) [0x7a3558]
+	chromedriver!(No symbol) [0x7e36a0]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,389 - ERROR -   Row    3  |  gabon
+2026-06-26 15:12:08,389 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 15:12:08,391 - ERROR -   Row    4  |  timor leste
+2026-06-26 15:12:08,392 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,393 - ERROR -   Row    5  |  bahamas (the)
+2026-06-26 15:12:08,393 - ERROR -            Reason: Save button failed: Message: 
+
+2026-06-26 15:12:08,394 - ERROR -   Row    6  |  cabo verde f
+2026-06-26 15:12:08,394 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,395 - ERROR -   Row    7  |  guinea bissau
+2026-06-26 15:12:08,395 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,396 - ERROR -   Row    8  |  saint helena ascension island tristan da cunha
+2026-06-26 15:12:08,396 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,397 - ERROR -   Row    9  |  saint helena ascension island tristan da cunha
+2026-06-26 15:12:08,397 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,398 - ERROR -   Row   10  |  bahamas the
+2026-06-26 15:12:08,398 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,399 - ERROR -   Row    7  |  bahamas the
+2026-06-26 15:12:08,401 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,404 - ERROR -   Row   12  |  t rkiye
+2026-06-26 15:12:08,408 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,409 - ERROR -   Row   24  |  guinea bissau
+2026-06-26 15:12:08,409 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,410 - ERROR -   Row   41  |  lao people s democratic republic
+2026-06-26 15:12:08,410 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,411 - ERROR -   Row   52  |  virgin islands british
+2026-06-26 15:12:08,411 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,413 - ERROR -   Row   60  |  land islands
+2026-06-26 15:12:08,413 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,414 - ERROR -   Row   62  |  lao people s democratic republic
+2026-06-26 15:12:08,414 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,415 - ERROR -   Row   64  |  lao people s democratic republic
+2026-06-26 15:12:08,415 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,416 - ERROR -   Row   92  |  r union
+2026-06-26 15:12:08,416 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,416 - ERROR -   Row  104  |  t rkiye
+2026-06-26 15:12:08,417 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,417 - ERROR -   Row  114  |  c te d ivoire
+2026-06-26 15:12:08,417 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,418 - ERROR -   Row  127  |  r union
+2026-06-26 15:12:08,418 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,419 - ERROR -   Row  147  |  cocos keeling islands
+2026-06-26 15:12:08,419 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,419 - ERROR -   Row  163  |  c te d ivoire
+2026-06-26 15:12:08,420 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,421 - ERROR -   Row  232  |  palestine state of
+2026-06-26 15:12:08,421 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,422 - ERROR -   Row  241  |  lao people s democratic republic
+2026-06-26 15:12:08,422 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,422 - ERROR -   Row  254  |  the democratic people s republic of korea
+2026-06-26 15:12:08,422 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,423 - ERROR -   Row  260  |  cocos keeling islands
+2026-06-26 15:12:08,423 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,423 - ERROR -   Row  269  |  t rkiye
+2026-06-26 15:12:08,423 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,423 - ERROR -   Row  270  |  svalbard jan mayen
+2026-06-26 15:12:08,424 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,424 - ERROR -   Row  294  |  r union
+2026-06-26 15:12:08,424 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,424 - ERROR -   Row  335  |  r union
+2026-06-26 15:12:08,425 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,425 - ERROR -   Row  338  |  c te d ivoire
+2026-06-26 15:12:08,425 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,425 - ERROR -   Row  341  |  timor leste
+2026-06-26 15:12:08,426 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,427 - ERROR -   Row  348  |  cabo verde f
+2026-06-26 15:12:08,427 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,428 - ERROR -   Row  349  |  bahamas the
+2026-06-26 15:12:08,428 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,428 - ERROR -   Row  357  |  land islands
+2026-06-26 15:12:08,429 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,429 - ERROR -   Row  369  |  r union
+2026-06-26 15:12:08,429 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,430 - ERROR -   Row  381  |  guinea bissau
+2026-06-26 15:12:08,430 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,430 - ERROR -   Row  385  |  the democratic people s republic of korea
+2026-06-26 15:12:08,430 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,430 - ERROR -   Row  387  |  guinea bissau
+2026-06-26 15:12:08,431 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,431 - ERROR -   Row  396  |  t rkiye
+2026-06-26 15:12:08,431 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,431 - ERROR -   Row  412  |  land islands
+2026-06-26 15:12:08,431 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,432 - ERROR -   Row  430  |  bahamas the
+2026-06-26 15:12:08,432 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,432 - ERROR -   Row  442  |  palestine state of
+2026-06-26 15:12:08,432 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,432 - ERROR -   Row  465  |  land islands
+2026-06-26 15:12:08,433 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,433 - ERROR -   Row  467  |  saint helena ascension island tristan da cunha
+2026-06-26 15:12:08,433 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,434 - ERROR -   Row  477  |  svalbard jan mayen
+2026-06-26 15:12:08,434 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,434 - ERROR -   Row  482  |  t rkiye
+2026-06-26 15:12:08,435 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,435 - ERROR -   Row  549  |  french polynesia
+2026-06-26 15:12:08,435 - ERROR -            Reason: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=149.0.7827.197); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x78999e]
+	chromedriver!(No symbol) [0x7a8079]
+	chromedriver!(No symbol) [0x80c64c]
+	chromedriver!(No symbol) [0x822df9]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,436 - ERROR -   Row  550  |  somalia
+2026-06-26 15:12:08,436 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,436 - ERROR -   Row  551  |  paraguay
+2026-06-26 15:12:08,436 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,436 - ERROR -   Row  552  |  viet nam
+2026-06-26 15:12:08,436 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,436 - ERROR -   Row  553  |  zimbabwe
+2026-06-26 15:12:08,436 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,437 - ERROR -   Row  554  |  mali
+2026-06-26 15:12:08,437 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,437 - ERROR -   Row  555  |  lithuania
+2026-06-26 15:12:08,437 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,437 - ERROR -   Row  556  |  guam
+2026-06-26 15:12:08,437 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,437 - ERROR -   Row  557  |  american samoa
+2026-06-26 15:12:08,438 - ERROR -            Reason: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a53e]
+	chromedriver!(No symbol) [0x7d83e7]
+	chromedriver!(No symbol) [0x805f86]
+	chromedriver!(No symbol) [0x801192]
+	chromedriver!(No symbol) [0x800b71]
+	chromedriver!(No symbol) [0x76db2e]
+	chromedriver!(No symbol) [0x76e0ce]
+	chromedriver!(No symbol) [0x76e5ad]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!(No symbol) [0x76d6a6]
+	chromedriver!(No symbol) [0x76cd02]
+	chromedriver!GetHandleVerifier [0xd8be1f+401ccf]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,438 - ERROR -   Row  127  |  guinea bissau
+2026-06-26 15:12:08,438 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,438 - ERROR -   Row  232  |  cabo verde f
+2026-06-26 15:12:08,438 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,438 - ERROR -   Row  241  |  guinea bissau
+2026-06-26 15:12:08,438 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,439 - ERROR -   Row  260  |  t rkiye
+2026-06-26 15:12:08,439 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,439 - ERROR -   Row  269  |  r union
+2026-06-26 15:12:08,439 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,440 - ERROR -   Row  270  |  saint helena ascension island tristan da cunha
+2026-06-26 15:12:08,440 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,440 - ERROR -   Row  294  |  virgin islands british
+2026-06-26 15:12:08,440 - ERROR -            Reason: First result row not clickable: Message: 
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x99a543+103f3]
+	chromedriver!GetHandleVerifier [0x99a584+10434]
+	chromedriver!(No symbol) [0x79a700]
+	chromedriver!(No symbol) [0x7e3bab]
+	chromedriver!(No symbol) [0x7e3dcb]
+	chromedriver!(No symbol) [0x825b32]
+	chromedriver!(No symbol) [0x806114]
+	chromedriver!(No symbol) [0x82339a]
+	chromedriver!(No symbol) [0x805e66]
+	chromedriver!(No symbol) [0x7d9159]
+	chromedriver!(No symbol) [0x7d9f24]
+	chromedriver!GetHandleVerifier [0xc24bba+29aa6a]
+	chromedriver!GetHandleVerifier [0xc20119+295fc9]
+	chromedriver!GetHandleVerifier [0xc4103e+2b6eee]
+	chromedriver!GetHandleVerifier [0x9b37f6+296a6]
+	chromedriver!GetHandleVerifier [0x9ba91d+307cd]
+	chromedriver!GetHandleVerifier [0x9a2d18+18bc8]
+	chromedriver!GetHandleVerifier [0x9a2ec5+18d75]
+	chromedriver!GetHandleVerifier [0x98c05f+1f0f]
+	KERNEL32!BaseThreadInitThunk [0x75f45d49+19]
+	ntdll!RtlInitializeExceptionChain [0x7762e12b+6b]
+	ntdll!RtlGetAppContainerNamedObjectPath [0x7762e0b1+231]
+
+2026-06-26 15:12:08,441 - ERROR - =======================================================
+2026-06-26 15:12:08,443 - INFO - Resubmit list saved to: logs/resubmit_20260626_151208.txt
+2026-06-26 15:12:10,863 - INFO - Done. Browser closed.

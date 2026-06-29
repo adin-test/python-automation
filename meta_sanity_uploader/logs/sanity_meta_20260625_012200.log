@@ -1,0 +1,25 @@
+2026-06-25 01:22:00,601  INFO      Loaded 154 rows from meta_data.xlsx
+2026-06-25 01:22:00,632  INFO      Resumed progress — 6 rows already done
+2026-06-25 01:22:01,821  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 01:22:36,480  INFO      Login confirmed — starting automation
+2026-06-25 01:22:36,482  INFO      Row 1/154  |  search: 'affiliate'
+2026-06-25 01:22:36,482  INFO        Already done — skipping
+2026-06-25 01:22:36,483  INFO      Row 2/154  |  search: 'canadian north'
+2026-06-25 01:22:36,484  INFO        Already done — skipping
+2026-06-25 01:22:36,487  INFO      Row 3/154  |  search: 'caribbean airlines'
+2026-06-25 01:22:36,487  INFO        Already done — skipping
+2026-06-25 01:22:36,488  INFO      Row 4/154  |  search: 'continental airlines'
+2026-06-25 01:22:36,488  INFO        Already done — skipping
+2026-06-25 01:22:36,489  INFO      Row 5/154  |  search: 'gol'
+2026-06-25 01:22:36,489  INFO        Already done — skipping
+2026-06-25 01:22:36,490  INFO      Row 6/154  |  search: 'intercaribbean airways'
+2026-06-25 01:22:40,370  INFO        Nav item clicked
+2026-06-25 01:22:45,009  INFO        Search field cleared
+2026-06-25 01:22:46,873  INFO        Typed search term: 'intercaribbean airways'
+2026-06-25 01:22:48,892  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:22:50,308  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:22:58,056  INFO        Meta description filled (151 chars)
+2026-06-25 01:22:59,438  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 01:23:02,729  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 01:23:03,745  INFO        Row 6 DONE
+2026-06-25 01:23:03,746  INFO      Row 7/154  |  search: 'lift'

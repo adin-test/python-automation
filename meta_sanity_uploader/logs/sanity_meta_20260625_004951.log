@@ -1,0 +1,7 @@
+2026-06-25 00:49:51,766  INFO      Loaded 161 rows from meta_data.xlsx
+2026-06-25 00:50:05,350  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 00:51:20,140  INFO      Login confirmed — starting automation
+2026-06-25 00:51:20,142  INFO      Row 1/161  |  search: '5 reasons bnpl is perfect for young travelers'
+2026-06-25 00:51:25,098  INFO        Nav item clicked
+2026-06-25 00:51:25,303  ERROR       Row 1 FAILED: 'Locator' object has no attribute 'triple_click'
+2026-06-25 00:52:46,502  INFO      Done  |  OK=0  Skip=0  Fail=1

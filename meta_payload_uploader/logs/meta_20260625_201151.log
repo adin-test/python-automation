@@ -1,0 +1,39 @@
+2026-06-25 20:11:51,350 - INFO - === FlyFairly Meta Description Uploader Started ===
+2026-06-25 20:11:51,633 - INFO - Loaded 2123 rows. Columns: ['URL', 'City', 'Optimized Meta', 'Language']
+2026-06-25 20:11:55,394 - INFO - Browser started
+2026-06-25 20:11:55,395 - INFO - Opening CMS list page: https://cms.flyfairly.com/admin/collections/destinations?depth=1&limit=5&page=1&locale=en
+2026-06-25 20:11:58,059 - INFO - Please sign in in the browser, then come back here and press ENTER.
+2026-06-25 20:12:16,554 - INFO - Login confirmed — starting automation.
+2026-06-25 20:12:23,101 - INFO - 
+=======================================================
+2026-06-25 20:12:23,105 - INFO - Row 1/2123 | niger [my]
+2026-06-25 20:12:23,106 - INFO - =======================================================
+2026-06-25 20:12:23,106 - INFO - Row 0: searching for 'niger' [my]
+2026-06-25 20:12:47,193 - INFO - Row 0: saved successfully
+2026-06-25 20:12:47,196 - INFO - SUCCESS  row 1 | 'niger'
+2026-06-25 20:12:48,198 - INFO - 
+=======================================================
+2026-06-25 20:12:48,199 - INFO - Row 2/2123 | algeria [fr]
+2026-06-25 20:12:48,199 - INFO - =======================================================
+2026-06-25 20:12:48,199 - INFO - Row 1: searching for 'algeria' [fr]
+2026-06-25 20:13:11,986 - INFO - Row 1: saved successfully
+2026-06-25 20:13:11,988 - INFO - SUCCESS  row 2 | 'algeria'
+2026-06-25 20:13:12,990 - INFO - 
+=======================================================
+2026-06-25 20:13:12,991 - INFO - Row 3/2123 | lithuania [pt-br]
+2026-06-25 20:13:12,991 - INFO - =======================================================
+2026-06-25 20:13:12,991 - INFO - Row 2: searching for 'lithuania' [pt-br]
+2026-06-25 20:13:36,939 - INFO - Row 2: saved successfully
+2026-06-25 20:13:36,941 - INFO - SUCCESS  row 3 | 'lithuania'
+2026-06-25 20:13:37,943 - INFO - 
+=======================================================
+2026-06-25 20:13:37,944 - INFO - Row 4/2123 | uruguay [es-es]
+2026-06-25 20:13:37,944 - INFO - =======================================================
+2026-06-25 20:13:37,945 - INFO - Row 3: searching for 'uruguay' [es-es]
+2026-06-25 20:13:57,861 - INFO - Interrupted by user
+2026-06-25 20:13:57,863 - INFO - 
+=======================================================
+2026-06-25 20:13:57,863 - INFO - FINAL STATS
+2026-06-25 20:13:57,863 - INFO - Progress: 3/2123 | Failed: 0 | Skipped: 0 | ETA: 1442.4 min
+2026-06-25 20:13:57,864 - INFO - No failures this run.
+2026-06-25 20:14:14,080 - INFO - Done. Browser closed.

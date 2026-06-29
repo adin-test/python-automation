@@ -1,0 +1,39 @@
+2026-06-25 01:16:34,292  INFO      Loaded 154 rows from meta_data.xlsx
+2026-06-25 01:16:34,322  INFO      Resumed progress — 3 rows already done
+2026-06-25 01:16:35,481  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 01:17:30,455  INFO      Login confirmed — starting automation
+2026-06-25 01:17:30,458  INFO      Row 1/154  |  search: 'affiliate'
+2026-06-25 01:17:30,458  INFO        Already done — skipping
+2026-06-25 01:17:30,459  INFO      Row 2/154  |  search: 'canadian north'
+2026-06-25 01:17:30,459  INFO        Already done — skipping
+2026-06-25 01:17:30,462  INFO      Row 3/154  |  search: 'caribbean airlines'
+2026-06-25 01:17:34,562  INFO        Nav item clicked
+2026-06-25 01:17:39,227  INFO        Search field cleared
+2026-06-25 01:17:40,764  INFO        Typed search term: 'caribbean airlines'
+2026-06-25 01:17:42,789  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:17:44,209  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:17:52,450  INFO        Meta description filled (157 chars)
+2026-06-25 01:17:53,804  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 01:18:53,819  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:18:55,326  INFO        Row 3 DONE
+2026-06-25 01:18:55,327  INFO      Row 4/154  |  search: 'continental airlines'
+2026-06-25 01:19:01,551  INFO        Nav item clicked
+2026-06-25 01:19:06,242  INFO        Search field cleared
+2026-06-25 01:19:07,980  INFO        Typed search term: 'continental airlines'
+2026-06-25 01:19:10,012  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:19:11,394  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:19:23,123  INFO        Meta description filled (159 chars)
+2026-06-25 01:19:24,929  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 01:20:24,953  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:20:26,475  INFO        Row 4 DONE
+2026-06-25 01:20:26,476  INFO      Row 5/154  |  search: 'gol'
+2026-06-25 01:20:30,953  INFO        Nav item clicked
+2026-06-25 01:20:35,629  INFO        Search field cleared
+2026-06-25 01:20:36,018  INFO        Typed search term: 'gol'
+2026-06-25 01:20:38,066  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:20:39,523  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:20:46,940  INFO        Meta description filled (151 chars)
+2026-06-25 01:20:48,235  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 01:21:48,240  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:21:49,761  INFO        Row 5 DONE
+2026-06-25 01:21:49,763  INFO      Row 6/154  |  search: 'intercaribbean airways'

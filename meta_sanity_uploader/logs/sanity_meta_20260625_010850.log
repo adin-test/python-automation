@@ -1,0 +1,32 @@
+2026-06-25 01:08:51,146  INFO      Loaded 154 rows from meta_data.xlsx
+2026-06-25 01:08:51,166  INFO      Resumed progress — 1 rows already done
+2026-06-25 01:08:52,357  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 01:09:34,073  INFO      Login confirmed — starting automation
+2026-06-25 01:09:34,074  INFO      Row 1/154  |  search: 'affiliate'
+2026-06-25 01:09:37,978  INFO        Nav item clicked
+2026-06-25 01:09:42,603  INFO        Search field cleared
+2026-06-25 01:09:43,451  INFO        Typed search term: 'affiliate'
+2026-06-25 01:09:45,475  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:09:46,908  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:09:54,310  INFO        Meta description filled (157 chars)
+2026-06-25 01:09:56,174  INFO        Publish clicked (button:has-text("Publish"))
+2026-06-25 01:10:56,197  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:10:57,715  INFO        Row 1 DONE
+2026-06-25 01:10:57,716  INFO      Row 2/154  |  search: 'canadian north'
+2026-06-25 01:11:02,583  INFO        Nav item clicked
+2026-06-25 01:11:07,237  INFO        Search field cleared
+2026-06-25 01:11:08,487  INFO        Typed search term: 'canadian north'
+2026-06-25 01:11:10,519  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:11:11,934  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:11:20,185  INFO        Meta description filled (153 chars)
+2026-06-25 01:11:23,357  INFO        Publish clicked (button:has-text("Publish"))
+2026-06-25 01:12:23,366  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:12:24,880  INFO        Row 2 DONE
+2026-06-25 01:12:24,883  INFO      Row 3/154  |  search: 'caribbean airlines'
+2026-06-25 01:12:29,744  INFO        Nav item clicked
+2026-06-25 01:12:34,389  INFO        Search field cleared
+2026-06-25 01:12:35,928  INFO        Typed search term: 'caribbean airlines'
+2026-06-25 01:12:37,951  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:12:39,356  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:12:47,238  INFO        Meta description filled (157 chars)
+2026-06-25 01:12:49,077  INFO        Publish clicked (button:has-text("Publish"))

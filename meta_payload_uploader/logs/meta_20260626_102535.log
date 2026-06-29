@@ -1,0 +1,5 @@
+2026-06-26 10:25:35,356 - INFO - === FlyFairly Meta Description Uploader Started ===
+2026-06-26 10:25:35,646 - INFO - Loaded 2123 rows. Columns: ['URL', 'City', 'Optimized Meta', 'Language']
+2026-06-26 10:25:39,385 - INFO - Browser started
+2026-06-26 10:25:39,389 - INFO - Opening CMS list page: https://cms.flyfairly.com/admin/collections/destinations?depth=1&limit=5&page=1&locale=en
+2026-06-26 10:25:42,151 - INFO - Please sign in in the browser, then come back here and press ENTER.

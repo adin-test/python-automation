@@ -1,0 +1,20 @@
+2026-06-25 01:00:06,901  INFO      Loaded 161 rows from meta_data.xlsx
+2026-06-25 01:00:06,930  INFO      Resumed progress — 0 rows already done
+2026-06-25 01:00:08,107  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 01:00:45,758  INFO      Login confirmed — starting automation
+2026-06-25 01:00:45,760  INFO      Row 1/161  |  search: '5 reasons bnpl is perfect for young travelers'
+2026-06-25 01:00:49,930  INFO        Nav item clicked
+2026-06-25 01:00:50,522  INFO        Search field cleared
+2026-06-25 01:00:54,120  INFO        Typed search term: '5 reasons bnpl is perfect for young travelers'
+2026-06-25 01:00:54,130  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:00:54,704  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 01:01:13,342  INFO        Meta description filled (131 chars)
+2026-06-25 01:01:14,158  INFO        Publish clicked (button:has-text("Publish"))
+2026-06-25 01:02:14,169  WARNING     No publish confirmation detected — proceeding anyway
+2026-06-25 01:02:15,677  INFO        Row 1 DONE
+2026-06-25 01:02:15,679  INFO      Row 2/161  |  search: '650airlines'
+2026-06-25 01:02:20,701  INFO        Nav item clicked
+2026-06-25 01:02:21,289  INFO        Search field cleared
+2026-06-25 01:02:22,273  INFO        Typed search term: '650airlines'
+2026-06-25 01:02:22,286  INFO        Results loaded (matched: [role="option"])
+2026-06-25 01:02:22,863  INFO        First result selected (ArrowDown + Enter)

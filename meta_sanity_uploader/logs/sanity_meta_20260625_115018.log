@@ -1,0 +1,123 @@
+2026-06-25 11:50:18,699  INFO      Loaded 13 rows from meta_data.xlsx
+2026-06-25 11:50:18,701  INFO      Resumed progress — 142 rows already done
+2026-06-25 11:50:38,419  INFO      Opening Sanity Studio — please sign in…
+2026-06-25 11:51:26,207  INFO      Login confirmed — starting automation
+2026-06-25 11:51:26,211  INFO      Row 1/13  |  search: 'airlines'
+2026-06-25 11:51:32,640  INFO        Nav item clicked
+2026-06-25 11:51:37,284  INFO        Search field cleared
+2026-06-25 11:51:38,090  INFO        Typed search term: 'airlines'
+2026-06-25 11:51:40,118  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:51:41,428  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:52:12,451  ERROR       Row 1 FAILED: seo.metaDescription field not found
+2026-06-25 11:52:12,460  INFO      Row 2/13  |  search: 'book now pay later'
+2026-06-25 11:52:19,538  INFO        Nav item clicked
+2026-06-25 11:52:24,236  INFO        Search field cleared
+2026-06-25 11:52:25,826  INFO        Typed search term: 'book now pay later'
+2026-06-25 11:52:27,850  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:52:29,159  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:52:47,537  INFO        Meta description filled (159 chars)
+2026-06-25 11:52:48,938  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:52:52,611  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:52:53,620  INFO        Row 2 DONE
+2026-06-25 11:52:53,621  INFO      Row 3/13  |  search: 'fly now pay later'
+2026-06-25 11:53:00,318  INFO        Nav item clicked
+2026-06-25 11:53:04,987  INFO        Search field cleared
+2026-06-25 11:53:06,498  INFO        Typed search term: 'fly now pay later'
+2026-06-25 11:53:08,518  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:53:09,816  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:53:26,082  INFO        Meta description filled (159 chars)
+2026-06-25 11:53:27,460  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:53:30,972  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:53:31,982  INFO        Row 3 DONE
+2026-06-25 11:53:31,983  INFO      Row 4/13  |  search: 'installments flights'
+2026-06-25 11:53:39,137  INFO        Nav item clicked
+2026-06-25 11:53:43,780  INFO        Search field cleared
+2026-06-25 11:53:45,475  INFO        Typed search term: 'installments flights'
+2026-06-25 11:53:47,581  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:53:49,170  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:53:59,619  INFO        Meta description filled (152 chars)
+2026-06-25 11:54:01,007  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:54:04,041  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:54:05,055  INFO        Row 4 DONE
+2026-06-25 11:54:05,056  INFO      Row 5/13  |  search: 'multiple airlines'
+2026-06-25 11:54:12,119  INFO        Nav item clicked
+2026-06-25 11:54:16,775  INFO        Search field cleared
+2026-06-25 11:54:18,297  INFO        Typed search term: 'multiple airlines'
+2026-06-25 11:54:20,324  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:54:21,625  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:54:34,685  INFO        Meta description filled (150 chars)
+2026-06-25 11:54:36,056  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:54:39,120  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:54:40,125  INFO        Row 5 DONE
+2026-06-25 11:54:40,128  INFO      Row 6/13  |  search: 'myislandjob'
+2026-06-25 11:54:46,434  INFO        Nav item clicked
+2026-06-25 11:54:51,086  INFO        Search field cleared
+2026-06-25 11:54:52,094  INFO        Typed search term: 'myislandjob'
+2026-06-25 11:54:54,121  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:54:55,525  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:55:26,535  ERROR       Row 6 FAILED: seo.metaDescription field not found
+2026-06-25 11:55:27,806  INFO      Row 7/13  |  search: 'affirm'
+2026-06-25 11:55:34,990  INFO        Nav item clicked
+2026-06-25 11:55:39,638  INFO        Search field cleared
+2026-06-25 11:55:40,274  INFO        Typed search term: 'affirm'
+2026-06-25 11:55:42,400  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:55:44,393  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:55:55,312  INFO        Meta description filled (130 chars)
+2026-06-25 11:55:56,671  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:55:59,821  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:56:00,827  INFO        Row 7 DONE
+2026-06-25 11:56:00,828  INFO      Row 8/13  |  search: 'billease'
+2026-06-25 11:56:07,870  INFO        Nav item clicked
+2026-06-25 11:56:12,501  INFO        Search field cleared
+2026-06-25 11:56:13,293  INFO        Typed search term: 'billease'
+2026-06-25 11:56:15,313  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:56:16,614  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:56:28,692  INFO        Meta description filled (132 chars)
+2026-06-25 11:56:30,098  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:56:33,338  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:56:34,349  INFO        Row 8 DONE
+2026-06-25 11:56:34,350  INFO      Row 9/13  |  search: 'grab'
+2026-06-25 11:56:41,239  INFO        Nav item clicked
+2026-06-25 11:56:45,866  INFO        Search field cleared
+2026-06-25 11:56:46,351  INFO        Typed search term: 'grab'
+2026-06-25 11:56:48,377  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:56:49,673  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:57:08,411  INFO        Meta description filled (158 chars)
+2026-06-25 11:57:09,806  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:57:13,008  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:57:14,014  INFO        Row 9 DONE
+2026-06-25 11:57:14,015  INFO      Row 10/13  |  search: 'klarna'
+2026-06-25 11:57:21,152  INFO        Nav item clicked
+2026-06-25 11:57:25,802  INFO        Search field cleared
+2026-06-25 11:57:26,442  INFO        Typed search term: 'klarna'
+2026-06-25 11:57:28,461  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:57:30,494  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:57:41,450  INFO        Meta description filled (130 chars)
+2026-06-25 11:57:42,842  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:57:46,799  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:57:47,809  INFO        Row 10 DONE
+2026-06-25 11:57:47,810  INFO      Row 11/13  |  search: 'tabby'
+2026-06-25 11:57:54,924  INFO        Nav item clicked
+2026-06-25 11:57:59,576  INFO        Search field cleared
+2026-06-25 11:58:00,130  INFO        Typed search term: 'tabby'
+2026-06-25 11:58:02,164  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:58:03,451  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:58:16,249  INFO        Meta description filled (129 chars)
+2026-06-25 11:58:17,837  INFO        Publish clicked ([data-testid="action-publish"])
+2026-06-25 11:58:20,622  INFO        Publish confirmed — 'Published just now' detected
+2026-06-25 11:58:21,631  INFO        Row 11 DONE
+2026-06-25 11:58:21,632  INFO      Row 12/13  |  search: 'zip'
+2026-06-25 11:58:28,766  INFO        Nav item clicked
+2026-06-25 11:58:33,400  INFO        Search field cleared
+2026-06-25 11:58:33,789  INFO        Typed search term: 'zip'
+2026-06-25 11:58:35,809  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:58:37,109  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 11:59:08,121  ERROR       Row 12 FAILED: seo.metaDescription field not found
+2026-06-25 11:59:23,720  INFO      Row 13/13  |  search: 'ways to pay'
+2026-06-25 11:59:30,959  INFO        Nav item clicked
+2026-06-25 11:59:35,629  INFO        Search field cleared
+2026-06-25 11:59:36,638  INFO        Typed search term: 'ways to pay'
+2026-06-25 11:59:38,656  INFO        Results loaded (matched: [role="option"])
+2026-06-25 11:59:39,944  INFO        First result selected (ArrowDown + Enter)
+2026-06-25 12:00:10,959  ERROR       Row 13 FAILED: seo.metaDescription field not found
+2026-06-25 12:00:26,782  INFO      Done  |  OK=9  Skip=0  Fail=4
